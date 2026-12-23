@@ -1,4 +1,5 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━ Changelog ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 What's new in each version of Aresia, newest first. Your version is at the top of the main menu.
 
 ━━━━━━━━━━━━━━ Version 1.0.1
