@@ -1,0 +1,54 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Animations ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The Animations menu plays poses on the wearer and holds them in place.
+
+━━━━━━━━━━━━━━ The Buttons
+
+- Pose: Opens the pose list (see below).
+- Pose Lock: While the collar is locked, the wearer can't change or stop poses, turn Layers on or off, change the heights or Stand Height, or change Pose Lock. Nobody of a lower rank than whoever turned it on can do those either, or turn it off. That rank and higher still can.
+- Park / Unpark: Sits the wearer on the ground and keeps them there (needs RLV). Only someone of the same or higher rank as whoever parked them can unpark. Ranks from high to low: Owner, Trust, the wearer. While the collar is unlocked, the wearer can park and unpark themselves. While it's locked, they can still park themselves and end their own Park, but not a Park someone else put on them.
+- Layers: Opens the Layers list (see below): animations that play on top of everything, as many at once as you like.
+- Height: Turns Stand Height on or off. Stand Height raises or lowers the wearer while no pose is playing.
+- ▲ and ▼: Raise or lower the wearer a little. The number between them is the current height. They show while a pose plays or Stand Height is on (needs RLV).
+- Help: Gives you this card.
+- Back: Returns to the main menu.
+
+━━━━━━━━━━━━━━ The Pose List
+
+The list shows 6 poses a page, each with a number.
+
+- 1 to 6: Plays the pose with that number.
+- ◀ and ▶ (bottom right): The previous or next page. ◀ shows after the first page, ▶ until the last.
+- Stop: Stops the pose.
+- To raise or lower the wearer for the playing pose, use ▲ and ▼ in the Animations menu. Each pose remembers its own height.
+
+━━━━━━━━━━━━━━ The Layers List
+
+Layers are animations that keep playing on top of the pose, such as looking up or standing up straight. Any number can be on at once. The list shows 6 a page, each with a number, and ✔ for the ones that are on.
+
+- 1 to 6: Turns that Layer on or off.
+- ◀ and ▶ (bottom right): The previous or next page.
+- Stop All: Turns every Layer off.
+- Layers that are on come back on every time the collar HUD is worn.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- The wearer is sat down again after a teleport if they were parked.
+- Adding poses: drop animations into the collar HUD. Names that start with ~ are hidden from the list.
+- Adding Layers: drop animations into the collar HUD with a name that starts with + (for example +look up). They show in the Layers list, not the pose list.
+- Taking a pose out of the collar HUD forgets its height.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+- animations: Opens the Animations menu.
+- pose: Opens the pose list.
+- layers: Opens the Layers list.
+- pose <name>: Plays that pose. It needs the pose's full name (capitals don't matter).
+- stop: Stops the pose.
+- park: Sits the wearer on the ground and keeps them there (needs RLV).
+- unpark: Ends the Park.
+- poselock on / poselock off: Pose Lock on or off.
+- up / down: Raises or lowers the wearer one step (2 cm), as ▲ and ▼. Needs RLV, and a pose playing or Stand Height on.
+- up <number> / down <number>: That many steps (1 to 100). For example, up 5 raises the wearer 10 cm.
+
+They follow the same rules as the buttons. See the main Help card for the prefix and channel. The COMMANDS card that came with the collar lists every command.

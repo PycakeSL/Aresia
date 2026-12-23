@@ -1,0 +1,109 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Attributions ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Aresia uses sounds, textures and animations made by other people. Their licenses ask for credit, which is given here.
+
+The sounds and textures are used by their Second Life UUIDs, so the files themselves aren't included. The animations are inside the HUD, with full permissions (modify, copy, transfer). None of them were changed.
+
+All of them are from OpenCollar:
+https://github.com/OpenCollarTeam/OpenCollar
+
+Unless an entry says otherwise, they're licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Some are under the License Terms for OpenCollar instead:
+https://raw.githubusercontent.com/OpenCollarTeam/OpenCollar/master/LICENSE
+
+━━━━━━━━━━━━━━ Lock Sound
+
+- Sound: lock_015_01 (OpenCollar's res/sounds/lock_015_01.wav)
+- Author: Wendy Starfall, from public domain recordings on freesound.org that she remastered for OpenCollar
+- License: CC BY-SA 4.0
+- UUID: dec9fb53-0fef-29ae-a21d-b3047525d312
+
+━━━━━━━━━━━━━━ Unlock Sound
+
+- Sound: lock_015_02 (OpenCollar's res/sounds/lock_015_02.wav)
+- Author: Wendy Starfall, from public domain recordings on freesound.org that she remastered for OpenCollar
+- License: CC BY-SA 4.0
+- UUID: 82fa6d06-b494-f97c-2908-84009380c8d1
+
+━━━━━━━━━━━━━━ Owner Accepted Sound
+
+- Sound: drop_808_0010 (OpenCollar's res/sounds/drop_808_0010.wav)
+- Author: Michael Fischer, who recorded this Roland TR-808 bass drum sample in 1994. Prepared for OpenCollar by Wendy Starfall.
+- License: CC BY-SA 4.0
+- UUID: f364b699-fb35-1640-d40b-ba59bdd5f7b7
+
+━━━━━━━━━━━━━━ Leash Texture: Chain
+
+- Texture: Chain (OpenCollar's res/textures/leash_chain.png)
+- Author: Ilse Mannonen, with later changes by Nandana Singh, Anika Mureaux and Wendy Starfall
+- License: License Terms for OpenCollar
+- UUID: 4cde01ac-4279-2742-71e1-47ff81cc3529
+
+━━━━━━━━━━━━━━ Leash Texture: Silk
+
+- Texture: Silk (OpenCollar's res/textures/leash_silk.png)
+- Author: Wendy Starfall
+- License: CC BY-SA 4.0
+- UUID: cdb7025a-9283-17d9-8d20-cee010f36e90
+
+━━━━━━━━━━━━━━ Leash Texture: Leather
+
+- Texture: Leather (OpenCollar's res/textures/leash_leather.png)
+- Author: Wendy Starfall
+- License: CC BY-SA 4.0
+- UUID: 8f4c3616-46a4-1ed6-37dc-9705b754b7f1
+
+━━━━━━━━━━━━━━ Leash Texture: Rope
+
+- Texture: Rope (OpenCollar's res/textures/leash_rope.png)
+- Author: Andria Babenco
+- License: License Terms for OpenCollar
+- UUID: 9a342cda-d62a-ae1f-fc32-a77a24a85d73
+
+━━━━━━━━━━━━━━ Animations
+
+- Animations: OpenCollar's poses, from res/anims/poses
+- License: CC BY-SA 4.0 for the authors named here. Anyone else's are under the License Terms for OpenCollar, section 5, which also credits OpenCollar's other animators.
+- OpenCollar has more than one version of some poses, so every author with a version is named.
+- The poses and their authors:
+  - back: Toy Wylie
+  - belly: Toy Wylie
+  - bend 1: Lillith Xue
+  - bend 2: Lillith Xue
+  - bend 3: Lillith Xue
+  - booty: the OpenCollar contributors
+  - bracelets: Tenshi Love
+  - cute lay: Lillith Xue
+  - cutie: Zontreck, Tenshi Love
+  - display: Lillith Xue, Tenshi Love
+  - doggie: Tenshi Love
+  - kneel: Toy Wylie, Lillith Xue, Tenshi Love
+  - kneel 1: Lillith Xue
+  - kneel 2: Lillith Xue
+  - nadu: Toy Wylie, Tenshi Love
+  - nadu cute back: Lillith Xue
+  - nadu cute front: Lillith Xue
+  - obeisance: Zontreck, Tenshi Love
+  - open: Lillith Xue
+  - present back: Lillith Xue
+  - present front: Lillith Xue
+  - rise: Lillith Xue, Tenshi Love
+  - shy: Wendy Starfall (from an original by Linda Kellie Henson), Tenshi Love
+  - spread 1: Lillith Xue
+  - spread 2: Lillith Xue
+  - spread 3: Lillith Xue
+  - stiffneck: Zontreck, Toy Wylie
+  - submit: Wendy Starfall (from an original by Linda Kellie Henson), Lillith Xue, Tenshi Love
+  - tower: Toy Wylie, Zontreck, Tenshi Love
+
+━━━━━━━━━━━━━━ Bell Sounds (Bell plugin)
+
+- Sounds: OpenCollar's bell sounds, from res/sounds
+- Author: Wendy Starfall, from public domain recordings on freesound.org that she remastered for OpenCollar (2015). Loudness-normalized and uploaded to Second Life by Trix7125 (2024).
+- License: CC BY-SA 4.0
+- The Bell's names and UUIDs:
+  - Brass 1 (bell_brass_01): 9a1f0d2e-0f32-21f7-7d83-1aeb428ace4a
+  - Silver 1 (bell_silver_01): f8be56c4-28c8-3095-4b61-d425467eb2cb
+  - Silver 2 (bell_silver_02): e0b061c0-9edd-6a49-cdd6-a197ab439391

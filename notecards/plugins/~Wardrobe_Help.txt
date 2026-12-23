@@ -1,0 +1,77 @@
+━━━━━━━━━━━━━━━━━━━━━━━━ Wardrobe ━━━━━━━━━━━━━━━━━━━━━━━━
+
+Wardrobe is a plugin that dresses and undresses the wearer from their #RLV folders: whole outfits, gear that goes with any outfit, and taking things off one by one. What's worn from a folder can be locked on. It needs RLV.
+
+━━━━━━━━━━━━━━ Setting Up The Folders
+
+In the wearer's inventory, inside the #RLV folder, make a folder named Aresia with three folders in it:
+
+#RLV/Aresia/Outfits: one folder for each outfit. Group them in folders as deep as you like, for example Outfits/Casual/Jeans. A folder with items in it is an outfit; folders inside an outfit are part of it (Outfits/Party/Shoes).
+
+#RLV/Aresia/Gear: things worn with any outfit, in folders as deep as you like, for example Gear/Bondage/Cuffs/My cuffs. Any folder can be put on or taken off, together with the folders inside it.
+
+#RLV/Aresia/Body: what stays on through every outfit change: mesh body, head, hands, feet, eyes, hair, and the skin, tattoo or makeup layers you always wear. It's locked while an outfit change takes everything else off, so it stays on. An outfit change won't run without this folder (it may be empty), so a mesh body never comes off by mistake. Put the items themselves (or copies) in it, not links: some viewers don't lock links.
+
+Each folder right in Body is a body (a whole avatar: Body/Human, Body/Neko), and only one is worn at a time. Items right in Body, not in a folder, go with every body. A body can have folders of its own (Body/Human/Hair/Long, Body/Human/Hair/Short).
+
+Folder names can't have a comma, "|", "/" or "=" in them. Folders whose names start with a dot are hidden. Copy items into the folders (or move copies): RLV wears what's in them.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Wardrobe menu shows the last outfit put on here, how many locks there are, and whether RLV is on.
+
+- Outfits: Opens the Outfits folder. Select a number to open a folder; an outfit opens on its options:
+  - Wear: Everything else comes off first, then the outfit goes on. What stays on: Body, the collar and its HUD, other HUDs, and anything locked. The outfit goes on over Body, so it never pushes anything of Body off.
+  - Add: Puts the outfit on over what's worn.
+  - Remove: Takes the outfit off.
+- Gear: Opens the Gear folder. A folder with folders inside has Options (top left) for the folder itself; a folder with no folders inside opens on its options:
+  - Wear: Puts the folder on, with the folders inside it, over what's worn.
+  - Remove: Takes the folder off, with the folders inside it.
+- Body: Opens the Body folder, like Gear, with Wear, Add and Remove:
+  - On a body (a folder right in Body): Wear takes the other bodies off, then puts this one on. Add puts it on over what's worn, other bodies too.
+  - On a folder inside a body: Wear puts it on and takes off what's on the same spots, like Wear in your inventory: wear Body/Human/Hair/Short and the long hair on the same spot comes off. Mind a mesh head and hair on the same spot. Add puts it on over what's worn.
+  - On the Body folder itself: Wear and Add put on only the items right in Body, not the bodies.
+  - Remove takes the folder off. Wear, Add and Remove take the folders inside too.
+- Strip: Lists what's worn now: every attachment by name, and the clothing layers. Select a number to take it off. The collar isn't listed. If it stays on, something has locked it.
+- Strip All: Takes everything off but Body, the collar, HUDs and what's locked. If the outfit is locked, its name stays in the menu while the lock does.
+- Locks: Lists every lock. Select a number to unlock it.
+- Help: Gives you this card.
+- Back: Goes up a folder, then back to the Wardrobe menu, then to the Plugins menu.
+
+In a folder list, ● means something in that folder is worn, 🔒 that it's locked.
+
+━━━━━━━━━━━━━━ Locks
+
+While something from a folder is worn, its options have Lock: what's worn from that folder can't be taken off, by the wearer or by the Wardrobe. The button then says Unlock. A folder with nothing worn can't be locked: put it on first.
+
+A lock covers the folders inside too: lock Gear/Bondage, and Gear/Bondage/Cuffs is held as well (its options say "from Gear/Bondage"; unlock it at Gear/Bondage or in Locks).
+
+- A locked outfit stops outfit changes: Wear on another outfit says so. Add and Strip All still work, and the locked outfit stays on.
+- Locked gear stays on through outfit changes.
+- Each lock has the rank of whoever set it (Owner, Trust, Wearer, Public). Only someone of that rank or higher can unlock it, while the person who set it still has that rank. When an Owner is removed, or a captor's capture ends, their locks can be unlocked by anyone.
+- Locks hold whether the collar is locked or not, and come back after a relog.
+- At most 20 locks at once.
+
+━━━━━━━━━━━━━━ Who Can Use It
+
+Everyone the collar lets in can use the Wardrobe: Owners, Trust users (a captor too), the wearer, and Public, Friends or Group users while those are on. Locks follow the ranks above. While the collar is locked, the wearer can't open plugins at all.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- It needs RLV, and a viewer from the last years: taking one attachment off by name needs RLV 2.9.20 or later, or Firestorm 4.7.9 or later.
+- An outfit change takes a few seconds: things come off, then the outfit goes on. It first checks that the outfit is there and has items in it, so a typo in a chat command takes nothing off.
+- RLV answers are cut at about 1000 letters, so a folder with very many folders inside (or very long names) may not list them all. Split it into more folders.
+- Items without modify permission work. An attachment goes on the point it was last worn on (or the point in its name).
+- Keep shapes, skins, eyes and system hair out of outfits: Second Life wears only one of each, so one in an outfit replaces the one from Body.
+- The wearer can still wear and take off things from their inventory by hand, unless a lock or an RLV restriction stops them.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu wardrobe: Opens the Wardrobe menu.
+- cu wardrobe outfit <name>: Wears an outfit from #RLV/Aresia/Outfits (everything else comes off first, but Body and what's locked), like "cu wardrobe outfit Casual/Jeans".
+- cu wardrobe wear <folder> / cu wardrobe remove <folder>: Puts on (over what's worn) or takes off a folder from #RLV/Aresia/Gear, with the folders inside it.
+- cu wardrobe strip: Takes everything off but Body, the collar, HUDs and what's locked.
+
+They follow the same rules as the buttons.

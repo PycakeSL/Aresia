@@ -1,0 +1,82 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━ Capture ━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Capture lets someone without access to the collar capture the wearer. It's in Access → Capture (it used to be a plugin). With Capture on, a person who isn't on the access list touches the collar and gets an offer to capture the wearer instead of "You don't have access." Blocked people never get it.
+
+The captor gets Trust access until the capture ends: they can lock the collar, use the leash, RLV, Animations and most of Settings, like any Trust user. They can't open Access, weld the collar or turn on Strict, and they can't undo what an Owner did.
+
+━━━━━━━━━━━━━━ How A Capture Goes
+
+- Someone touches the collar and presses Capture.
+- Mode Ask: the wearer is asked first, and has a minute to say Yes. Someone the wearer says no to (or doesn't answer) has to wait 2 minutes before trying again.
+- Mode Risky: nobody asks. The capture happens at once.
+- Auto Lock: the collar locks for the captor. Auto Leash: the captor gets the leash (unless someone already has it).
+- Menu Block: the wearer is blocked from the collar's menu and chat commands until the capture ends. Touching the collar opens only Capture, so they can still Run Away (unless Helpless). A wearer who is on the Owner or Trust list isn't blocked.
+- While captured, the collar holds the wearer like an Owner would: a locked collar holds them even when nobody is their Owner.
+- Nobody can capture a wearer who is already captured, or who is on someone's leash.
+
+A capture ends when:
+- the captor presses Release,
+- the wearer presses Run Away (not while Helpless). The captor then has to wait 10 minutes before trying again,
+- an Owner presses Free,
+- an Owner takes the captor off the access list, or blocks them, or makes them an Owner.
+
+When it ends, the captor leaves the Trust list. A lock the captor put on comes off (an Owner's lock stays, and so does any lock while an Owner's Timer lockdown runs), and so does a leash in the captor's hand. If an Owner made the captor an Owner, the capture ends but they keep holding the leash, now as an Owner. Menu Block's block comes off too.
+
+━━━━━━━━━━━━━━ Helpless
+
+While Helpless is on, the wearer can't run away, and can't take their captor off the access list. Only the captor or an Owner can end the capture.
+
+- The wearer can turn it on for themselves (they're asked to confirm), and an Owner can turn it on (the wearer has to say Yes). It stays on for every capture.
+- The captor can ask for it during a capture (the wearer has to say Yes). That one lasts only for that capture, and the captor can turn it off again.
+
+━━━━━━━━━━━━━━ Buttons
+
+For Owners (and the wearer, while not captured), the Capture menu shows the status, the mode and every setting (✔ on, ✕ off):
+
+- Enable / Disable: Turns Capture on or off. Turning it off doesn't end a capture that's going on: use Free for that.
+- Mode: Ask (the wearer decides each time) or Risky (no asking). The menu doesn't show which while someone is captured.
+- Helpless: On or off (see Helpless above). Turning it on asks the wearer first; the menu comes back once they've answered.
+- Auto Lock / Auto Leash: Lock the collar, or hand the captor the leash, when a capture starts.
+- Menu Block: Block the wearer from the collar's menu while captured (see How A Capture Goes). It's taken when a capture starts, so changing it during a capture counts from the next one.
+- Free: For an Owner, during a capture: ends it.
+- My Reports: For an Owner: start or stop the reports to yourself. It's off until you turn it on.
+- Help: Gives you this card.
+- Back: Returns to the Access menu (the captor and the captured wearer go back to the main menu).
+
+The captor opens Capture with the Access button (Trust can't open Access itself). Their menu shows how long the capture has lasted, with:
+- Release: Lets the wearer go.
+- Helpless: Asks the wearer to give up running away (or turns the captor's own Helpless off again).
+
+The wearer's menu while captured shows the same, with:
+- Run Away: Ends the capture. Gone while Helpless.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything (and the wearer, while no Owner is listed).
+- The wearer can set Capture up for themselves. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set it up again.
+- While the collar is locked, a wearer who isn't an Owner can see Capture but not change it.
+- While captured, the wearer can only run away, even while the collar is locked: Access → Capture (or a touch, with Menu Block), and "capture runaway" works under Strict and Menu Block too.
+
+━━━━━━━━━━━━━━ Curfew
+
+With the Curfew plugin too, ranks decide. An Owner's curfew outranks the captor (Trust): it still teleports the wearer Home, and the captor's leash lets go so it doesn't pull them back. The capture itself goes on. A curfew the wearer set on themselves is outranked by the captor: the captor's leash, Park or Stay Seated keeps them where they are, and it doesn't teleport them at all during the capture. The Locations plugin follows the same rules.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Reports come as IMs from ":", for example: Cupcake Puppy · 22:00 SLT Capture → captured by Someone. Each Owner who wants them turns on My Reports.
+- The captor's notice that a capture ended comes as an IM too.
+- RLV restrictions the captor turned on stop once the collar is unlocked. If an Owner's lock keeps the collar locked, an Owner can switch them off.
+- Updating keeps Capture's settings and a capture that's going on. Taking the !capture script out of the HUD ends a capture.
+- The script has to keep its name, !capture. With another name, someone who touches the collar is told they don't have access instead of getting the offer.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu capture: Opens the Capture menu.
+- cu capture on / cu capture off: Turns Capture on or off.
+- cu capture runaway: The captured wearer runs away (not while Helpless). Works while locked, under Strict and under Menu Block.
+- cu capture release: The captor lets the wearer go.
+- cu capture free: An Owner ends the capture.
+
+They follow the same rules as the buttons. Nobody can capture the wearer by chat: only by touching the collar.

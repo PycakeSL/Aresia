@@ -1,0 +1,87 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Leash ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The leash keeps the wearer close to whoever holds it. The end of the leash works like a wall: the wearer can walk anywhere within the length, but not past it. If the holder walks away, the wearer is pulled along behind them.
+
+━━━━━━━━━━━━━━ The Buttons
+
+- Grab: Take the leash yourself.
+- Follow: Only the wearer sees it, in place of Grab. Pick someone nearby to follow. They get a pop-up and have to accept within a minute. Following works like a leash, but without the leash particles.
+- Unleash: Takes the leash off. While the leash is tied to an object, it shows in place of Anchor.
+- Unfollow: Shows in place of Unleash while the wearer is following someone. Ends the Follow.
+- Length: How far the wearer can go. Pick a preset or press Custom to type one. The leash never pulls the wearer closer than about a metre, so a shorter length works like 1 m.
+- Face: Lists people and objects nearby. Pick one and the wearer turns to face it. Needs RLV, and doesn't work while the wearer is sitting.
+- Yank: Stands the wearer up and pulls them quickly to the holder, up to about a metre from them. It doesn't stand up a Parked wearer, a wearer held by a relay device, or a wearer held by a higher rank's Stay Seated (Force Sit) or Unsit restriction.
+- Anchor: Ties the leash to an object nearby instead of a person. Custom lets you type an object's UUID.
+- Pass: Hands the leash to someone nearby. They get a pop-up and have to accept it within a minute. Once they accept, the leash has their rank, not the passer's (see Who Can Change It).
+- Get Holder: Gives you the Leash Holder. Wear it while you hold the leash: the leash ends at it, and the wearer follows you when you teleport to another region.
+- Configure: Leash settings and looks (see below).
+- Help: Gives you this card.
+- Back: Returns to the main menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+While the leash is on, only the person holding it, or someone of the same or higher rank as whoever put it on, can unleash, pass, anchor, Yank, change the length or change No Escape. Ranks from high to low: Owner, Trust, the wearer.
+
+The wearer is outside the ranks:
+- While the collar is unlocked, the wearer can always change or take off their own leash.
+- While the collar is locked, the wearer can still Follow, Pass, Anchor, change the length, use Configure and Unleash or Unfollow, but only while they aren't leashed, or on a leash or Follow they started themselves. Once someone else grabs, passes or anchors it, it isn't theirs anymore. They can't Yank, and can't use Face while leashed.
+
+So if someone else leashes the wearer while the collar is locked, the wearer can't just take it off, pass it or change it.
+
+Whoever holds the leash can always open this menu by touching the collar, even if they aren't on the access list (for example, a friend the wearer passed the leash to, or someone the wearer follows). They can unleash, pass, anchor, change the length, Face, Yank and Get Holder, but not Configure. The menu stops working for them once they no longer hold the leash. Blocked users can't open it.
+
+━━━━━━━━━━━━━━ Configure
+
+Configure has two pages: ▶ at the bottom right goes to the second, ◀ comes back. Reset is at the top left of the first page. The first has Texture, Color, Auto TP, No Escape, Ribbon and Turn; the second has Scale, Burst, Gravity and Glow.
+
+- No Escape: While leashed (or following), the wearer can't fly, can't teleport (only the holder can still send them a teleport offer), and can't sit on things farther away than the leash length.
+- Auto TP: When the holder teleports to another region, the wearer is teleported after them (see Teleports below). On by default. Like No Escape, only someone who may change the leash can switch it while leashed.
+- Turn: The wearer turns to face the holder when pulled. Needs RLV. Off by default.
+- Ribbon: Draws the leash as a flat ribbon instead of separate links.
+- Texture: Pick the leash's texture from the list (Chain, Silk, Leather and Rope to start with). Custom adds your own: type the texture's UUID, then a name for its button, for example "4cde01ac-4279-2742-71e1-47ff81cc3529 Chain". Without a name, the button shows the UUID's first 8 characters. The texture is saved in the list and put on the leash. The list shows 5 textures a page (◀ and ▶ at the bottom right go back and forward when there are more), with Custom first and Delete at the top left. Delete switches to delete mode: each texture you press is taken off the list, until you press Delete again or Back. Deleting the texture in use puts Chain back on the leash. Only Owners, Trust and the wearer can add or delete textures. The list keeps up to 30.
+- Color, Scale, Glow, Gravity, Burst: Change how the leash looks. Use ▲ and ▼ to step a value, the number button next to Back to change the step size, or Custom to type a value.
+- Reset: Puts all leash settings back to the defaults, and adds back any of the four starting textures that were deleted. No Escape and Auto TP stay as they are if you aren't allowed to change them.
+
+━━━━━━━━━━━━━━ Teleports
+
+The leash (and a Follow) can teleport the wearer to the holder. This needs RLV.
+
+- Other regions: When the holder teleports to another region, the wearer is teleported after them. The holder needs to wear the Leash Holder, or their own handle with the leash holder script in it. It tells the collar where the holder went. Only while Configure → Auto TP is on.
+- Stuck: If the wearer is stuck behind a wall for a few seconds, or the holder suddenly ends up far away in the same region, the wearer is teleported next to the holder.
+
+The wearer is never teleported while:
+- they are Parked, held by Stay Seated (Force Sit), or held by a relay device (a cage or trap),
+- the collar is locked and a teleport restriction from RLV → Restrictions was switched on by a higher rank than the leash's (the rank of whoever put the leash on, or the holder's own if higher),
+- a plugin set up by a higher rank than the leash's limits teleports, or keeps the wearer seated (Timer's Sit Lock, Curfew's Lockdown),
+- walls are close all around them (they look like they're in a cage),
+- or, for Stuck only, they are sitting.
+
+Some land sends every teleport to its landing point. No script can get around that. On that land the leash walks the wearer over instead.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- If the holder leaves and doesn't come back, the wearer gets a warning after 2 minutes, and the leash comes off after 7 minutes.
+- If the wearer sits on something farther away than the leash length, they are stood up (needs RLV). Not while they are Parked or held by Stay Seated (Force Sit).
+- If the holder wears the Leash Holder, the leash attaches to it instead of their body.
+- The holder gets a message when a collar links to their Leash Holder, and when a wearer can't follow them.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+- leashmenu: Opens the Leash menu.
+- leash / grab: Takes the leash. When the wearer says it, they pick someone to follow instead.
+- unleash / unfollow: Takes the leash off, or ends a Follow.
+- yank: Stands the wearer up and pulls them quickly to the holder.
+- length: Opens the Length menu.
+- length <meters>: Sets the leash length (0.1 to 100 meters).
+- follow: Pick someone nearby to follow. Wearer only.
+- anchor: Opens the list of objects nearby, to tie the leash to one.
+- anchor <uuid>: Ties the leash to that object.
+- pass: Opens the list of people nearby, to hand the leash to one.
+- pass <uuid>: Hands the leash to that person. They still have to accept it.
+- face: Opens the Face list (needs RLV).
+- leash configure: Opens Configure.
+- leash noescape on / leash noescape off: No Escape on or off (the old leash strict on / off still works).
+- leash turn on / leash turn off: Turn on or off.
+- leash autotp on / leash autotp off: Auto TP on or off.
+
+They follow the same rules as the buttons. A leash holder who isn't on the access list can't use them. See the main Help card for the prefix and channel. The COMMANDS card that came with the collar lists every command.

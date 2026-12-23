@@ -1,0 +1,53 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━ Timer ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Timer is a plugin for a lockdown that lasts a set time. Start locks the collar, puts on the restrictions you chose, and can keep the wearer seated. When the time is up, all of it lets go by itself.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Timer menu shows the status (stopped, or how long is left of how long), and each setting (✔ on, ✕ off).
+
+- Start: Starts the lockdown. The collar locks if it isn't locked yet. While it runs, this button is Release.
+- Release: For an Owner: ends the lockdown early. The wearer can never end it early, not even one they started themselves.
+- Add Time: While it runs, adds more time: 15 minutes to 8 hours, or Custom to type any time. The wearer can add time too. An Owner can also take time off by typing a minus in Custom, like -30.
+- Time: How long the lockdown lasts: 30 minutes to 1 day, or Custom to type any time up to 7 days (like 45 for minutes, 2h, 1h30 or 2d).
+- Restrictions: Opens the collar's RLV → Restrictions menu, choosing for the Timer: the same categories and the same restrictions, one by one. What you choose there holds while the lockdown runs, and nothing is put on while you choose. See RLV help, Choosing For A Plugin.
+- Sit Lock: Keeps the wearer seated while it runs. They stay on the furniture they sit on when it starts (use RLV → Force Sit to put them there first), or, if they're standing, they're sat down on the ground. If they get up anyway (a relog, a leash), they're sat back down.
+- Hide Time: The wearer isn't told how long is left. Owners still see it.
+- Random: The real time is picked when it starts, somewhere between half and all of Time. Good with Hide Time.
+- Online Only: The time only counts while the wearer is logged in. Off: it counts all the time, logged in or not.
+- My Reports: For an Owner: start or stop the reports to yourself. It's off until you turn it on. An Owner who is removed from Access, or moved to Trust or Block, loses it.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can start, change and release it.
+- The wearer can set up and start their own lockdown while it's stopped and the collar is unlocked. Once it runs, they can only add time, even with no Owner listed: it's a self-lock.
+- While it runs, only Owners change it. During a lockdown an Owner started, only an Owner can unlock the collar, even if someone else had locked it before.
+- The wearer and Trust users can open Timer to see it. Nobody else can.
+- The locked wearer can't open other plugins, but while a lockdown runs, their Plugins button opens Timer, to see how long is left and to add time.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- When it ends, the restrictions and the seat let go, and the collar unlocks if Timer locked it. If the collar was already locked when it started, it stays locked.
+- The wearer is told when it starts, at 15, 5 and 1 minute left, and when it's over (with Hide Time on, only the start and the end, without how long).
+- Reports come as IMs from ":", in the same style as Spy's, for example: Cupcake Puppy · 22:40 SLT Timer → started by Jo Resident: 2 h, 3 restrictions, Sit Lock. Each Owner who wants them turns on My Reports.
+- Only someone of the same or higher rank can get the wearer out of Sit Lock (Force Sit, Stand, Park, Yank or a leash teleport).
+- Sit Lock doesn't sit them back while something else holds them (a leash, Park, Force Sit's Stay Seated, a capture). If the seat is gone from their region, Sit Lock lets go and the Owners are told.
+- Without RLV, the lock still works, but there are no restrictions and no Sit Lock.
+- The restrictions use the values set in RLV → Restrictions with ✎. The wearer can't change the Timer's restrictions or their values while it runs. An Owner can, and the change holds within a few seconds.
+- With no Owner listed, the wearer keeps full access to the collar, so they can still unlock it: the lockdown is on their honor.
+- Updating keeps a running lockdown, if the Timer script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu timer: Opens the Timer menu. The locked wearer can use it while a lockdown runs (to see how long is left and add time), also under Strict.
+- cu timer start / cu timer start <time>: Starts the lockdown (with that time, if given): locks the collar, holds the chosen restrictions and Sit Lock.
+- cu timer release: Ends the lockdown early. Owners only.
+- cu timer add <time>: Adds time. Owners and the wearer; an Owner can take time off with a minus: cu timer add -30.
+- cu timer time <time>: Sets how long it lasts.
+- cu timer sit on|off / cu timer hide on|off / cu timer random on|off / cu timer online on|off: Turns Sit Lock, Hide Time, Random or Online Only on or off.
+
+They follow the same rules as the buttons. A <time> is a number of minutes (45) or a time like 2h, 1h30 or 2d, up to 7 days. The restrictions are chosen in the menu.

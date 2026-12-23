@@ -1,0 +1,47 @@
+━━━━━━━━━━━━━━━━━━━━━━━━ Hovertext ━━━━━━━━━━━━━━━━━━━━━━━━
+
+Hovertext is a plugin that floats a text over the collar, where everyone can read it.
+
+━━━━━━━━━━━━━━ Where It Shows
+
+Link a small prim to the collar where you want the text, and put $hovertext in its description. The text floats right above it. Make the prim invisible if you don't want to see it.
+
+Without that prim the text still works: it floats over the collar itself, lifted above the head.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Hovertext menu shows the status, the color and the text.
+
+- Text: Type the text. \n starts a new line, so Property of\nMistress shows on two lines. It turns Hovertext on.
+- Color: Nine colors, or Custom to type your own, like #ff50b4 or 255 80 180.
+- ▲ / ▼: Moves the $hovertext prim, and the text with it, up or down by 2 cm. It stays there, also after taking the collar off. Without that prim they do nothing.
+- Enable / Disable: Turns the text on or off. The text and color are kept.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything.
+- The wearer can set Hovertext up for themselves. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set it up again.
+- The wearer and Trust users can open Hovertext to see it. Nobody else can.
+- The locked wearer can't open plugins.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- The collar needs the collar script that came with this plugin. With an older one, no text shows.
+- A text can have about 200 letters. Symbols and emoji count as 2 to 4 each.
+- \n\n makes an empty line.
+- Hiding the collar hides the text too, unless the $hovertext prim also has $nohide in its description.
+- If you put $hovertext on a prim while the collar is worn, the text moves there the next time you change it.
+- Updating keeps the text and color, if the Hovertext script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu hovertext: Opens the Hovertext menu.
+- cu hovertext on / cu hovertext off: Turns the floating text on or off.
+- cu hovertext text <words>: Sets the text and turns it on. \n starts a new line (cu hovertext text Property of\nMistress).
+- cu hovertext color <color>: A color's name, #ff50b4, or red green blue from 0 to 255.
+
+They follow the same rules as the buttons.

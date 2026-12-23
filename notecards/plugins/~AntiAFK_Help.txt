@@ -1,0 +1,59 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━ AntiAFK ━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AntiAFK is a plugin that catches the wearer going AFK (away from the keyboard) and punishes it. When the wearer seems to be gone, they're asked "Are you there?". If they don't answer in time, they count as AFK: their Owners are told, and AntiAFK can announce it, send them Home, and hold a penalty of RLV limits until a while after they're back.
+
+━━━━━━━━━━━━━━ How It Knows
+
+- Activity: using the movement keys, moving the camera (looking around, zooming, mouse look), typing or talking in local chat, and using the AntiAFK menu. Being moved by a leash or a vehicle doesn't count.
+- Idle: after this long without any activity, the wearer is asked "Are you there?". The question also comes as soon as the viewer marks them Away.
+- Answer: the wearer has this long to press I'm Here. Doing anything at all also answers it.
+- No answer: the wearer counts as AFK, since their last activity.
+- Back: the moment they do anything (or press I'm Here, even late), they're back. They're told how long they were AFK.
+
+━━━━━━━━━━━━━━ Buttons
+
+The AntiAFK menu shows the status (watching, asking, AFK, a penalty or a break, with how long), and each setting (✔ on, ✕ off).
+
+- Idle: How long without activity before the question: 5 minutes to an hour. Away Only: only when the viewer marks them Away. The Answer buttons set how long they have to answer: 30 seconds to 2 minutes.
+- Checks: Spot checks. At random times, about this often, the wearer must answer "Are you there?", even while they're active. Moving doesn't answer a spot check: only the I'm Here button does, and it's in a different place each time. Off by default.
+- Penalty: Restrictions that are put on when the wearer goes AFK and stay on for the Penalty Time after they're back. Restrictions opens the collar's RLV → Restrictions menu, choosing for AntiAFK: the same categories and the same restrictions, one by one, and nothing is put on while you choose (see RLV help, Choosing For A Plugin). Time sets how long: 5 minutes to 4 hours, Off, or Custom to type any time up to 7 days (like 45 for minutes, 2h, 1h30 or 2d).
+- Announce: Local chat says "<wearer> is AFK." and "<wearer> is back." on or off.
+- Send Home: Teleports the wearer Home when they go AFK (needs RLV and a Home from Settings → Set Home). Not when they're already on the Home parcel, nor while they're leashed, captured, parked or held seated. If they still aren't Home a minute later (a device or a higher rank's restrictions can stop the teleport), Owners with My Reports on are told it didn't work.
+- Breaks: Lets the wearer take breaks on their own, on or off. On by default.
+- Break: A break of 15 minutes to 2 hours: AntiAFK doesn't watch until it's over. An AFK on right now is excused, with no penalty. While a break is on, this button is End Break. Owners can always give the wearer a break.
+- Enable / Disable: Turns AntiAFK on or off. Off ends everything: an AFK (excused), a penalty and a break.
+- My Reports: For an Owner: start or stop the reports to yourself. It's off until you turn it on. An Owner who is removed from Access, or moved to Trust or Block, loses it.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything (and the wearer, while no Owner is listed).
+- The wearer can set AntiAFK on themselves while the collar is unlocked. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set their own again.
+- The wearer and Trust users can open AntiAFK to see it. Nobody else can.
+- Breaks: Owners give them. The wearer takes them while Breaks is on, even while the collar is locked: the locked wearer can't open plugins, so they use chat (see below).
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Reports come as IMs from ":", in the same style as Spy's, for example: Cupcake Puppy · 22:40 SLT AntiAFK → AFK at Rising Gorge (232,198,3600): no activity for 11 min, sending them Home. Each Owner who wants them turns on My Reports.
+- Logging off doesn't get out of it: an AFK that was on when the wearer logged off ends when they log in again, and the penalty starts then.
+- AntiAFK watches the movement keys, but they work as always. If your viewer has a Release Keys button and you press it, AntiAFK takes them back within a minute.
+- Without RLV, the questions, reports and Announce still work, but there's no penalty and nobody is sent Home.
+- The penalty uses the values set in RLV → Restrictions with ✎. The wearer can't change the penalty's restrictions or their values while they're on.
+- Updating keeps AntiAFK's settings, if the AntiAFK script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu antiafk: Opens the AntiAFK menu.
+- cu antiafk on / cu antiafk off: Turns AntiAFK on or off.
+- cu antiafk idle <time> / cu antiafk idle away: How long without activity before "Are you there?", or only when the viewer marks the wearer Away.
+- cu antiafk answer <seconds>: How long the wearer has to answer (10 to 300).
+- cu antiafk checks <time> / cu antiafk checks off: Random spot checks about this often, or none.
+- cu antiafk penalty <time> / cu antiafk penalty off: How long the penalty lasts after the wearer is back, up to 7 days (its restrictions are chosen in the menu).
+- cu antiafk announce on|off / cu antiafk home on|off / cu antiafk breaks on|off: Turns Announce, Send Home or Breaks on or off.
+- cu antiafk break <time>: Takes (or, for an Owner, gives) a break. Works while locked and under Strict, while Breaks is on.
+- cu antiafk back: Ends the break. Works while locked and under Strict.
+
+They follow the same rules as the buttons. A <time> is a number of minutes (45) or a time like 2h, 1h30 or 2d. Idle, Checks and breaks can be 1 minute to 8 hours; the penalty up to 7 days.

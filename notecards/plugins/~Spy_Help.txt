@@ -1,0 +1,57 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Spy ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Spy is a plugin that tells the wearer's Owners what the wearer does, by IM. Each kind of report has its own on/off button. Only Owners get the reports, and only after they turn on My Reports for themselves. Never Trust users or anyone else, and never the wearer.
+
+Nothing is watched until the wearer agrees. The first time anyone opens Spy, the wearer is asked. They can take it back later (see Consent below).
+
+━━━━━━━━━━━━━━ What It Can Report
+
+- Home: The wearer arrives at Home or leaves it. Home is a parcel, set in the collar's Settings → Set Home (or the "sethome" chat command) while the wearer stands on it. Every plugin shares that one Home.
+- Detach: The wearer takes off the HUD, or the collar, or puts it back on.
+- Local: What the wearer says in local chat. Only the wearer's own words, never anyone else's. Each line comes as its own Chat line in the report.
+- Login: The wearer logs in: where, how long they were offline, whether RLV is on, whether the collar is locked and worn.
+- Teleports: Where the wearer teleports, or which region they walk or fly into, with a map link.
+- Activity: The collar is locked or unlocked, welded or unwelded; the wearer is leashed, unleashed or follows someone; someone is added to or removed from Owner, Trust or Block; RLV is turned off or on in the collar.
+- Relay: A cage, trap or other relay device catches the wearer, or lets them go.
+- Sitting: The wearer sits on something (its name, owner and place), or stands up. It checks twice a second, so even a quick sit and stand is reported.
+
+━━━━━━━━━━━━━━ Buttons
+
+The menu has two pages: ▶ at the bottom right goes to the second, ◀ comes back. Each page lists its own reports, with ✔ for on and ✕ for off.
+
+- Page 1: Home, Teleports, Sitting, Login, Detach, Local.
+- Page 2: Activity, Relay.
+- Top row on both pages: My Reports for Owners (Withdraw for the wearer), Help.
+
+- Home, Detach, Local, Login, Teleports, Activity, Relay, Sitting: Turn that report on or off.
+- Home can't be turned on until a Home is set in Settings → Set Home; trying gives an error.
+- My Reports: For an Owner: start or stop the reports to yourself. It's off for every Owner until they turn it on themselves. An Owner who is removed from Access, or moved to Trust or Block, loses it.
+- Withdraw: For the wearer: take back your consent (see below).
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+Only Owners change what Spy watches (and the wearer, while no Owner is listed). The wearer can open Spy to see what's on. Nobody else can open it.
+
+━━━━━━━━━━━━━━ Consent
+
+- The first time Spy is opened, the wearer is asked whether to allow it. If they say No, or don't answer within 2 minutes, nothing changes, and Spy asks again next time.
+- Once they agree, all reports start off, and an Owner picks which ones to turn on. Each Owner who wants the reports turns on My Reports.
+- Withdraw: the wearer can take their consent back while the collar is unlocked. Spy turns off and the Owners with My Reports on are told. Turning it back on needs the wearer's consent again. While the collar is locked, the wearer can't open plugins at all.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Reports come as IMs from ":", one line per event, in order, for example: Cupcake Puppy · 22:13 SLT Teleport → Rising Gorge (232,198,3600). The time is Second Life time. Places are map links: click one to see it on the map or go there. Each event comes as its own IM, right away.
+- When the HUD is taken off, what's waiting is sent at once, from the HUD's own name.
+- An Owner who is offline gets the IMs by email, if they have that turned on in Second Life. Otherwise they may miss them.
+- Second Life runs no scripts while someone logs out, so a logout can't be reported as it happens. The next Login report says how long the wearer was offline instead.
+- If the wearer took the HUD off first, the next time it's worn counts as "put back on", even if they logged out in between.
+- Spy only sees what happens while the HUD is worn.
+- Resetting the HUD's scripts while the collar is unlocked starts everything over, Spy too: it is off until the wearer agrees again.
+- Updating keeps Spy's settings, if the Spy script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu spy: Opens the Spy menu, or asks the wearer for consent the first time.
+- cu spy <report> on / cu spy <report> off: Turns one report on or off (home, detach, local, login, teleports, activity, relay, sitting). Owners only.

@@ -1,0 +1,169 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Main Menu ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Aresia is a collar system: a HUD for the wearer, and the collar itself. The wearer opens the menu by touching the collar HUD. Everyone else touches the collar itself. Most menus have their own Help button with a card just for that menu.
+
+- Lock / Unlock: Locks the collar on. While locked the wearer can't take off the collar or its HUD, and the restrictions picked in RLV → Restrictions turn on. A wearer who isn't an Owner can't unlock it themselves (see The Locked Wearer below). Only someone of the same or higher rank as whoever locked it can unlock it (see Ranks below). Gone while the collar is welded. A lock and an unlock sound play from the collar, or from the HUD when no collar is worn (then only the wearer hears them).
+- Weld: Only shows for Owners while Settings → Weldable is on and the collar itself is worn (the HUD alone can't be welded). The wearer is asked first. A welded collar is locked for good: Lock / Unlock disappears and the status reads Welded, until an Owner uses an Unwelder (see Welding below).
+- Access: Who can use the collar. Owners, and the wearer with limits.
+- RLV: Restrictions, the relay, Force Sit and exceptions.
+- Leash: Grab, Follow, length, face, pass, anchor and leash looks.
+- Animations: Poses, Layers, Park and height.
+- Plugins: Extra add-ons installed in the collar HUD. The locked wearer can't use them.
+- Settings: Hide or show the collar. Allow Hide: whether the locked wearer may hide or show it themselves. Weldable: shows Weld for Owners while the collar is worn. Strict: after the wearer agrees, their main menu shows only Close, Hide, Update and Animations. Only an Owner other than the wearer can turn it on, and the wearer can't turn it on or off. If no Owner other than the wearer is left, it turns itself off. The wearer also gets Memory (on the last page), which makes every script say how much memory it uses, then how much the whole HUD counts for, and Import, which takes over the settings of another Aresia HUD they're wearing (see Updating & Redelivery below). Memory Limit: how much free memory (in KB) each script keeps on top of what it uses: 10 unless it's changed, 8 to 64. Less makes the HUD count for less memory, more is safer. Leave the box blank for no limits. Owners can set it, and so can the wearer while the collar is unlocked. Prefix and Channel: what you type before a chat command, and the channel commands are heard on (see Chat Commands below). Set Home: saves the parcel and the spot the wearer stands on as Home. There's one Home for every plugin that uses it (Spy's Home report and Curfew, for example). Owners can set it, and so can the wearer while the collar is unlocked.
+- Update / Redeliver: Only shows for the wearer. See Updating & Redelivery below.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ FAQ ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Q: How do I stop the wearer from unlocking or using the collar?
+A: Lock it, then do one of these:
+- Make someone else Owner, and keep the wearer off the Owner list. While locked, the wearer can't unlock or free themselves (see The Locked Wearer below).
+- Turn on Access → Block Wearer (an Owner other than the wearer). They can't open the menu at all.
+- With nobody on the Owner list, turn on Public, and have someone else lock it. The wearer is then held until someone nearby unlocks them. A lock the wearer put on themselves, they can always unlock.
+
+Q: What's the difference between Owner, Trust, Blocked, and not being on any list?
+A:
+- Owner: Can use everything.
+- Trust: Can use everything except Access, RLV Exceptions and turning on Strict.
+- Blocked: Can't open the menu at all.
+- Not on any list: Can't open the menu, unless Public, Friends or Group is on (then they get Trust access). The wearer is the exception: they can always open it, with the limits in The Locked Wearer below while it's locked, unless an Owner turned on Access → Block Wearer.
+
+Q: Can an Owner remove another Owner?
+A: Yes.
+
+Q: Are restrictions still on while the collar is unlocked?
+A: The ones from RLV → Restrictions only work while the collar is locked. Everything else (the leash, the relay, Force Sit, Park) works locked or unlocked.
+
+Q: How do I start over?
+A: Unlock the collar, then reset the HUD's scripts (Build → Scripts → Reset Scripts). Every setting, the access list too, goes back to its default. While the collar is locked (or welded), a reset keeps everything.
+
+Q: How do I unweld the collar?
+A: An Owner clicks an Unwelder object and picks the wearer from the list. The torch heats up first: 60 seconds, or an hour if it's your own collar. You and the wearer both have to stay within 5 metres of it, or it cancels. Click it again to stop. The collar stays locked afterwards, so it can be unlocked as usual.
+
+Helpful Notes
+
+- Only an Owner other than the wearer can block the wearer (Access → Block Wearer). It turns itself off once no other Owner is listed.
+- The list starts empty. While nobody is an Owner, the wearer has full access and can add Owners, themselves too.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ The Locked Wearer ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+While the collar is unlocked, the wearer can use almost everything: RLV on and off, restrictions, exceptions, the relay, Animations and the leash. Only an Owner can change the Owner list (or the wearer, while nobody is an Owner).
+
+While the collar is locked, the wearer is "the locked wearer" unless they're an Owner. While nobody is an Owner, the wearer is only held if Public is on too and someone else locked the collar, or while they're captured (Access → Capture). The locked wearer:
+- can't unlock the collar or use Plugins (except AntiAFK's breaks by chat, and Timer while a lockdown runs: the Plugins button opens it). Capture's Run Away is in Access → Capture,
+- can't turn RLV off, or change restrictions, exceptions, Stay Seated (Force Sit), Strict (Settings), Pose Lock, Allow Hide or Weldable,
+- can't hide the collar while Allow Hide is off,
+- can only change the relay while its Wearer setting is on, never Wearer itself, and can't turn Helpless off while a device holds them,
+- can't free themselves from what someone else did: no unleashing, no unparking or standing up out of Stay Seated when someone else parked or sat them, no releasing relay devices while Helpless is on,
+- can Follow, Pass, Anchor, change the leash length and settings, and Unleash or Unfollow, but only while not leashed or on a leash they started themselves, never on one someone else put on them,
+- can still Force Sit and Park themselves, and get up again from their own sit or Park,
+- can add people to Block (and to Trust while Trust Wearer is on).
+
+The other help cards say what each menu allows.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Ranks ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ranks from high to low: Owner, Trust, the wearer, everyone else (Public, Friends and Group users).
+
+What someone does to the wearer can only be undone by someone of the same or higher rank. If an Owner leashes the wearer, a Trust user or a Public user can't unleash them, but another Owner can. This covers:
+- the lock: unlocking. If the wearer locked it themselves, anyone else may unlock it. While an Owner's Timer lockdown runs, only an Owner can, whoever locked it,
+- the leash: unleashing, passing, anchoring, length, Yank and No Escape,
+- Park, and a Force Sit held by Stay Seated: standing the wearer up or sitting them somewhere else,
+- Stay Seated (Force Sit), Strict (Settings) and Pose Lock: turning them off. Allow Hide: turning it back on,
+- each restriction in RLV → Restrictions: switching it off or changing its value. Yank and the leash teleports can't get past one from a higher rank either, and nor can they, Force Sit, Stand or Park get past what a higher rank's plugin holds (Timer's Sit Lock, for example),
+- relay devices: releasing one needs the same or higher rank as the device's owner.
+
+A rank only counts while someone of that rank or higher is still on the access list. If the last Owner is removed, what they did can be undone by whoever is left.
+
+The wearer is outside the ranks: free while the collar is unlocked. For the locked wearer, see The Locked Wearer above.
+
+If someone loses access while they have a menu open (removed, blocked, or Public, Friends or Group turned off), their next button press says ": You don't have access to this collar." and closes it.
+
+The collar's chat messages (refusals, errors and the rest) come from the name ":". The collar HUD takes that name for the one message, then gets its own name back.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Welding ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Turn on Settings → Weldable. An Owner then sees Weld on the main menu, while the wearer has the collar on. Welding is for the collar itself, so it doesn't show with only the HUD worn.
+- Pressing Weld asks the wearer. If they say Yes, the collar locks (if it wasn't already) and is welded: nobody can unlock it from the menu.
+- To unweld, an Owner clicks an Unwelder object (one came with the collar, and anyone's works, as long as it's a genuine one from the collar's maker), picks the wearer, and the collar is unwelded once the torch has heated up (an hour on your own collar, 60 seconds on someone else's). It stays locked.
+- Keep at least one Owner on the access list while welded. With none left, nothing can unweld it.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Chat Commands ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Most buttons can also be pressed by typing: the prefix, then the command. Type it in local chat, or on the command channel. If the prefix is "cu":
+
+cu leash
+/1 cu length 5
+/1cuyank
+
+In local chat, put a space after the prefix (so ordinary words that start with the same letters aren't taken as commands). On the command channel the space is optional. Capitals don't matter.
+
+- Prefix: The first two letters of the wearer's username, until it's changed in Settings → Prefix (one word, up to 8 letters). Type "reset" there to go back to the default.
+- Channel: 1, until it's changed in Settings → Channel. Local chat (channel 0) always works too.
+- Who: The same people who can touch the collar, with the same limits. Only Owners and the wearer can change the prefix and channel, and not the locked wearer.
+- Commands that do something don't open a menu. They say what they did, or why they couldn't. Commands that open a menu open it, as the button does.
+- While Settings → Strict holds the wearer, they can only use menu, hide, show, update and the Animations commands (and capture, while captured, antiafk break / back, and timer while a lockdown runs).
+- The collar only hears commands said within chat range of the wearer (20 m).
+
+Main menu
+- menu: Opens the main menu.
+- lock: Locks the collar.
+- unlock: Unlocks the collar.
+- weld: Welds the collar. Owners only, while Settings → Weldable is on and the collar itself is worn. The wearer is asked first.
+- update: Updates or redelivers the collar, as the Update / Redeliver button. Wearer only.
+- plugins: Opens the Plugins menu.
+- help: Gives you the main Help card.
+
+Settings
+- settings: Opens the Settings menu.
+- hide: Hides the collar.
+- show: Shows the collar.
+- allowhide on / allowhide off: Whether the locked wearer may hide or show the collar themselves.
+- prefix: Asks for a new prefix.
+- prefix <new>: Sets the prefix (one word, up to 8 letters).
+- prefix reset: Puts the prefix back to the default.
+- channel: Asks for a new command channel.
+- channel <number>: Sets the command channel.
+- sethome: Saves the parcel and the spot the wearer stands on now as Home, for every plugin that uses it (like Spy and Curfew). Owners, and the wearer unless the collar is locked.
+- getauth: Tells you your access (Owner, Trust, Wearer or Guest).
+- info: Says the collar's name, version, prefix and channel.
+
+The Access, Animations, Leash, RLV and Plugins cards each list their own commands. The COMMANDS card that came with the collar lists every command.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Updating & Redelivery ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The collar checks for updates by itself and shows the result next to the version at the top of the menu.
+
+(Current) - You have the newest version. The Redeliver button sends you a fresh copy.
+(x.x.x Available) - A new version is out. Press Update to get it.
+(Updates offline) - The collar can't check for updates: its update system (the Second Life Experience it uses) isn't available here.
+(Check failed) - The update system answered, but the update server didn't.
+
+Only the wearer sees the Update / Redeliver button.
+
+If a check fails, nothing else changes. The collar keeps working and your settings are safe. The Update / Redeliver button just stays hidden until the next check works.
+
+How to update and keep your settings:
+1. Press Update (or Redeliver). Everything arrives in your inventory, one thing at a time. Keep each one.
+2. Find the new HUD in your Objects folder: it's the one that isn't worn.
+3. Right-click it and choose Add, not Wear. Wear takes your old HUD off first, and then nothing can be moved over (a locked HUD can't be taken off at all).
+4. Your old HUD asks: "Move your settings to it?" It always asks, even while locked.
+- Yes: everything moves to the new HUD: Owners, Trust and Blocked, Public, Friends and Group, the lock and weld, restrictions and exceptions, the relay and its devices, the leash, poses and Park, Force Sit, and every setting. Animations you added are copied too. No-copy ones can't be copied, so you're told which to move yourself. Then the old HUD comes off. It's blank now, so you can delete it.
+- No: if the old HUD is locked, the new one comes off (unlock first to start the new one fresh). If it isn't locked, the new HUD starts fresh, and the old one is erased and comes off.
+- No answer within 2 minutes: nothing moves and your old HUD stays in charge. Use Import to be asked again.
+Plugins aren't moved: put them in the new HUD yourself. Until you do, the restrictions and locks they were holding are off. Keep wearing your collar: it switches over to the new HUD by itself.
+
+Missed the question? Wear both HUDs, click the new one, then Settings → ▶ → Import. Your old HUD asks again, and this time No changes nothing. Import replaces everything on the HUD you press it on, so it only works while that HUD is unlocked and nobody is on its access list.
+
+Until you answer Yes, your old HUD keeps control of the collar, the relay and chat commands.

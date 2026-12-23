@@ -1,0 +1,47 @@
+━━━━━━━━━━━━━━━━━━━━━━━━ Proximity ━━━━━━━━━━━━━━━━━━━━━━━━
+
+Proximity is a plugin for restrictions that follow the Owners. The restrictions you choose go on, or come off, when an Owner comes near the wearer, and switch back when they leave.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Proximity menu shows the status (Off, nobody near, or who is near) and each setting (✔ on, ✕ off).
+
+- Enable / Disable: Turns Proximity on or off. Off lets go of its restrictions.
+- Mode: What happens when an Owner comes near.
+  - Apply when near: the restrictions go on while an Owner is near, and come off when they leave.
+  - Lift when near: the restrictions are on while no Owner is near, and come off while one is.
+- Range: How near an Owner must be: 5, 10, 20, 30 or 50 metres, Custom to type any distance up to 255 metres, or Region (anywhere in the wearer's region).
+- Restrictions: Opens the collar's RLV → Restrictions menu, choosing for Proximity: the same categories and the same restrictions, one by one. Nothing is put on while you choose. See RLV help, Choosing For A Plugin. The menu's Restrictions line shows how many are chosen, and whether they're on or lifted right now.
+- Trust Counts: Trust users count as near too, not only Owners.
+- Tell Wearer: The wearer is told when someone comes near or goes, and whether their restrictions went on or came off.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything.
+- The wearer can set Proximity up for themselves (with Trust Counts, it can follow their Trust users while no Owner is listed). Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set it up again.
+- The wearer and Trust users can open Proximity to see it. Nobody else can.
+- The locked wearer can't open plugins.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Near means in the wearer's region and within Range. Someone in a neighbouring region doesn't count, even a few metres away across the border.
+- The wearer never counts, even when they're an Owner themselves.
+- It looks every 5 seconds. Someone who leaves counts as gone after 30 seconds, so walking along the edge of the range doesn't switch it on and off.
+- With Lift when near, the restrictions are on whenever no Owner is near, also while no Owner is listed at all.
+- The restrictions use the values set in RLV → Restrictions with ✎. The wearer can't change Proximity's restrictions or their values while they're on. An Owner can, and the change holds at once.
+- Without RLV, Proximity still sees who is near and tells the wearer, but there are no restrictions.
+- Updating keeps Proximity's settings, if the Proximity script is put in the new HUD. While its script isn't in the HUD, its restrictions are off.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu proximity: Opens the Proximity menu.
+- cu proximity on / cu proximity off: Turns Proximity on or off.
+- cu proximity mode apply / cu proximity mode lift: Its restrictions go on (apply) or come off (lift) while an Owner is near.
+- cu proximity range <metres> / cu proximity range region: How near an Owner must be (1 to 255 m), or anywhere in the region.
+- cu proximity trust on|off / cu proximity tell on|off: Turns Trust Counts or Tell Wearer on or off.
+
+They follow the same rules as the buttons. The restrictions are chosen in the menu.

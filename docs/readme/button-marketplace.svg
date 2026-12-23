@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" role="img" aria-label="Marketplace">
+  <title>Marketplace</title>
+  <rect width="156" height="40" rx="6" fill="#FFFFFF"/>
+  <g transform="translate(16 10) scale(0.8333)" fill="none" stroke="#150D1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l2.3 10.6a1.8 1.8 0 0 0 1.8 1.4h7.6a1.8 1.8 0 0 0 1.7-1.3L20.7 8H6.1"/><circle cx="9.8" cy="19.6" r="1.4"/><circle cx="16.6" cy="19.6" r="1.4"/></g>
+  <text x="45" y="25.3" textLength="92" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#150D1A">Marketplace</text>
+</svg>

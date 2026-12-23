@@ -1,0 +1,156 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ RLV ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RLV lets the collar control the wearer's viewer: stop them from flying, teleporting, touching things, sitting and much more. The wearer needs a viewer with RLV turned on (Firestorm, Catznip, Alchemy and others have it in their settings).
+
+When the collar is worn it checks for RLV by itself. If RLV isn't found, only Back, Help and Enable / Disable show in this menu. After a login it looks again a few times in the first minutes, in case the viewer was slow to load.
+
+While the collar is locked, the wearer (unless they're an Owner, or nobody is an Owner and Public is off or they locked it themselves) can't turn RLV off, or change the restrictions, the exceptions, Secure or Stay Seated. They can still use Force Sit, but not while someone else's Stay Seated or Park holds them. They can't use Force TP. The relay follows its Wearer and Helpless settings.
+
+━━━━━━━━━━━━━━ The RLV Menu
+
+- Disable / Enable: Turns all of the collar's RLV off or on. Owners can always do this. The wearer can only do it while the collar is unlocked. After Enable the menu comes back once the viewer has answered, within about 5 seconds. If it doesn't answer, RLV shows as Not detected: turn RLV on in the viewer's settings and relog.
+- Restrictions: Pick which restrictions the collar puts on the wearer.
+- Relay: Lets other objects (cages, traps, furniture) put restrictions on the wearer.
+- Exceptions: People who can get through the restrictions. Owners, and the wearer unless the lock holds them (see above).
+- Force Sit: Sit the wearer on something nearby, or on the ground.
+- Secure: Some restrictions come in a secure version (Send and Receive IMs, Hear chat, See emotes, Chat on channels, Request and Receive TP, Share items). On (the default): only the collar's own exceptions (RLV → Exceptions) let anyone through them. Off: exceptions from the wearer's other objects count too. The menu's Secure line shows which. Press to switch. Owners can always do this; the wearer only while the collar is unlocked.
+- Force TP: Teleports the wearer. Owners and Trust can use it, and the wearer unless the lock holds them (see above). While the wearer is leashed, only the person holding the leash can, and the leash comes off as the wearer goes. Paste a map link (maps.secondlife.com/secondlife/Region/128/128/25). It gets past the collar's own teleport restrictions up to your rank, but not a relay device's or a higher rank's. Not while the wearer is held by Stay Seated or Parked: end those first.
+- Clear All: Releases every relay device at once.
+- Help: Gives you this card.
+- Back: Returns to the main menu.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Restrictions ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+These only work while the collar is locked. You can set them up while it's unlocked, and they turn on the moment it's locked.
+
+A restriction can only be switched off, or its value changed, by someone of the same or higher rank as whoever switched it on (Owner, Trust, the wearer, everyone else). The wearer can, while the collar is unlocked.
+
+The restrictions are grouped into categories (like Touch, Outfit and Build). The menu shows three categories per page.
+
+- ◀ and ▶: Go to the previous or next page of categories.
+- ▲: Opens the category under it, so you can switch its restrictions one at a time.
+- Category button: Switches its whole category on or off at once.
+
+○ means nothing in the category is on.
+● means at least one restriction in it is on.
+
+━━━━━━━━━━━━━━ Inside A Category
+
+Each restriction has a numbered button.
+
+○ means the restriction is off.
+● means the restriction is on. Press the button to switch it.
+
+Some restrictions have a setting, like a distance. They show a ✎ next to their name, with the current value, for example "Touch far ✎ (1.5)".
+To change it, press ✎ ○ to turn on Modify mode, then press the restriction's button and type the new value. Press ✎ ● to go back to switching. Leave the box blank to go back to the default value.
+Some restrictions have no value until you set one: Send, Start and Receive IMs (a distance, see Good To Know) and Nametags. Without one, distance doesn't matter: they block everyone.
+
+
+
+If a restriction is taken out of the RLV Restrictions notecard, it's switched off and its value is forgotten.
+
+━━━━━━━━━━━━━━ Choosing For A Plugin
+
+Some plugins (Timer, AntiAFK's Penalty, Proximity) have a Restrictions button that opens this same menu, choosing for that plugin. The top line then says "▸ Choosing for → Timer" (in place of the Version line).
+- ○ and ● show the plugin's own list, not the collar's. Switching them puts nothing on: the plugin puts them on when it needs them.
+- Clear: Empties the plugin's list.
+- Back: Goes back to the plugin.
+- ✎ values are shared: a value changed here changes it for the collar too, and the other way round.
+- While the plugin is holding its restrictions (a running Timer, an AFK penalty, Proximity's while they're on), the wearer can't change its list or values, here or in the collar's own Restrictions. While the collar is locked, neither can anyone of a lower rank than whoever set the plugin up. An Owner can.
+Opened from the RLV menu, Restrictions is the collar's own, as always.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Hide textures turns the world plain. Its ✎ value is the texture shown instead (a texture UUID).
+- Chat on channels also stops the wearer's own commands on /1, and other HUDs that use channel chat. Menus still work.
+- RLV → Exceptions lets Owners and Trust users through Send, Start and Receive IMs, Hear chat and See emotes.
+- Send, Start and Receive IMs' ✎ value is a distance in metres as min;max: 0;20 still lets IMs through with people within 20 m. Nametags' ✎ is one distance: tags of people within it stay visible. Both only work in viewers with RLVa (Firestorm and others). In other viewers, IMs aren't blocked at all while a distance is set.
+- Highlight transparent, Wireframe, Buy and Pay only work in viewers with RLVa (Firestorm and others).
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Relay ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The relay lets objects like cages, traps and furniture put their own restrictions on the wearer. Up to 3 devices can hold the wearer at once. Their restrictions work whether the collar is locked or not.
+
+- Mode: Press to switch between Off, Ask and Auto. It goes back to Ask whenever the collar resets.
+  Off: Every device is ignored.
+  Ask: The wearer gets a pop-up to Allow or Deny each new device. Without an answer within a minute the device is refused for now, and may ask again after 2 minutes. A device the wearer denied stays refused until a relog or Clear.
+  Auto: Every device is accepted.
+- Wearer: While the collar is locked, the wearer can change the relay settings (Helpless too) only if this is on. While it's unlocked, the wearer always can.
+- Owners: In Ask mode, devices owned by Owners are accepted without asking.
+- Trust: In Ask mode, devices owned by Trust users are accepted without asking.
+- Helpless: While the collar is locked, the wearer can't free themselves from a device. Someone else has to do it. While a device holds them, the wearer can't turn Helpless off either.
+- Clear: Releases every device. Devices that were denied may ask again.
+- 1, 2, 3: Releases that one device.
+
+Releasing a device needs the same or higher rank as the device's owner (Owner, Trust, the wearer, everyone else). Clear needs that for every device.
+
+Only an Owner, or the wearer while the collar is unlocked, can switch Wearer.
+
+Devices owned by the wearer are always accepted, even while Block Wearer is on. Devices owned by Blocked users are always refused, and a device lets go of the wearer as soon as its owner is blocked.
+
+In Ask mode, up to 5 devices can wait for an answer at once. More are refused until the wearer has answered.
+
+A device only needs permission to add restrictions or to force something. Taking restrictions off never needs it.
+
+After a relog, each device that was holding the wearer is asked if it's still there. Only the ones that answer get their restrictions back. If one was keeping the wearer seated, the wearer is sat back down.
+
+Protocol: RLV Relay 1.100 and ORG 0004.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Exceptions ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Exceptions let chosen people get through the wearer's restrictions. For example, an owner can still IM the wearer, or teleport them, even when IMs and teleports are blocked.
+
+- Owner: Exceptions for every Owner.
+- Trust: Exceptions for every Trust user.
+- Custom: Exceptions for people you name yourself, each with their own set.
+
+There are 8 exceptions: Force TP, Accept TP requests, Receive TP offers, Send IMs, Start IMs, Receive IMs, Hear chat and See emotes. Press a number to switch one. ● means on.
+
+A Custom UUID must belong to an avatar. A Custom person's exceptions don't work while they're on the Blocked list.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Force Sit ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Force Sit looks for objects within 20 meters and lists them, nearest first.
+
+- 1 to 6: Sit the wearer on that object. If the wearer is Parked, this ends the Park.
+- ◀ and ▶ (bottom right): More objects, if there are more than 6. ◀ shows after the first page, ▶ until the last.
+- Ground: Sit the wearer on the ground.
+- Stand: Stands the wearer up. It only shows while the wearer is sitting.
+- Stay Seated: Keeps the wearer sitting. While the collar is locked, they can't change Stay Seated. If someone else sat them down, they can't stand up until someone else presses Stand. If they sat themselves down, they can press Stand. Anyone else needs the same or higher rank as whoever sat the wearer down to stand them up, sit them somewhere else, or turn Stay Seated off (and as whoever turned Stay Seated on).
+
+With Stay Seated on, the collar checks a few seconds later that the sit or stand happened. If something else stopped it (a relay device, another restriction), Stay Seated goes back to how it was and you're told. If the wearer relogs while Stay Seated holds them, they are sat back down where they were.
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Chat Commands ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RLV
+- rlv: Opens the RLV menu.
+- rlv on / rlv off: Turns the collar's RLV on or off, as Enable / Disable.
+- rlv add <restriction>: Switches that restriction on, by its name in the menu (rlv add touch far) or its RLV command (rlv add fly).
+- rlv rem <restriction>: Switches that restriction off, the same way.
+- restrictions: Opens the Restrictions menu.
+- exceptions: Opens the Exceptions menu.
+- relay: Opens the Relay menu.
+
+Force Sit
+- sit: Opens the Force Sit list.
+- sit <uuid>: Sits the wearer on that object.
+- sit ground: Sits the wearer on the ground.
+- stand / unsit: Stands the wearer up.
+
+Relay
+- relay off / relay ask / relay auto: Sets the relay's mode.
+- relay helpless on / relay helpless off: Helpless on or off.
+- relay wearer on / relay wearer off: Wearer on or off.
+- relay clear: Releases every relay device, as Clear All.
+
+They follow the same rules as the buttons, and need RLV, except rlv and rlv on / off. See the main Help card for the prefix and channel. The COMMANDS card that came with the collar lists every command.

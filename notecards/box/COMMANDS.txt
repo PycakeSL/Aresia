@@ -1,0 +1,223 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Commands ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Every chat command of the Aresia collar. Most buttons can also be pressed by typing: the prefix, then the command. Type it in local chat, or on the command channel. If the prefix is "cu":
+
+cu leash
+/1 cu length 5
+/1cuyank
+
+In local chat, put a space after the prefix (so ordinary words that start with the same letters aren't taken as commands). On the command channel the space is optional. Capitals don't matter.
+
+- Prefix: The first two letters of the wearer's username, until it's changed in Settings → Prefix (one word, up to 8 letters).
+- Channel: 1, until it's changed in Settings → Channel. Local chat (channel 0) always works too.
+- Who: The same people who can touch the collar, with the same limits.
+- Commands that do something don't open a menu. They say what they did, or why they couldn't. Commands that open a menu open it, as the button does.
+- While Settings → Strict holds the wearer, they can only use menu, hide, show, update and the Animations commands (and capture, while captured, antiafk break / back, and timer while a lockdown runs).
+- The collar only hears commands said within chat range of the wearer (20 m).
+
+In this list, words in < > are what you fill in: <uuid> is an avatar's or object's key, <number> a number. "a / b" means a or b.
+
+━━━━━━━━━━━━━━ Main Menu
+
+- menu: Opens the main menu.
+- lock: Locks the collar.
+- unlock: Unlocks the collar.
+- weld: Welds the collar. Owners only, while Settings → Weldable is on and the collar itself is worn. The wearer is asked first.
+- update: Updates or redelivers the collar, as the Update / Redeliver button. Wearer only.
+- plugins: Opens the Plugins menu.
+- help: Gives you the main Help card.
+
+━━━━━━━━━━━━━━ Settings
+
+- settings: Opens the Settings menu.
+- hide: Hides the collar.
+- show: Shows the collar.
+- allowhide on / allowhide off: Whether the locked wearer may hide or show the collar themselves.
+- prefix: Asks for a new prefix.
+- prefix <new>: Sets the prefix (one word, up to 8 letters).
+- prefix reset: Puts the prefix back to the default.
+- channel: Asks for a new command channel.
+- channel <number>: Sets the command channel.
+- sethome: Saves the parcel and the spot the wearer stands on now as Home, for every plugin that uses it (like Spy and Curfew). Owners, and the wearer unless the collar is locked.
+- getauth: Tells you your access (Owner, Trust, Wearer or Guest).
+- info: Says the collar's name, version, prefix and channel.
+
+Only Owners and the wearer can change the prefix and channel, and not the locked wearer.
+
+━━━━━━━━━━━━━━ Access
+
+- access: Opens the Access menu.
+- access list: Tells you in chat who is on each list.
+- add owner / add trust / add block: Opens the list of people nearby, to add one to that list.
+- add owner <uuid> / add trust <uuid> / add block <uuid>: Adds that person straight away. The UUID must be an avatar's.
+- rem owner / rem trust / rem block: Opens that list's page, to remove someone from it.
+- rem owner <uuid> / rem trust <uuid> / rem block <uuid>: Removes that person straight away.
+- public on / public off: Public access on or off.
+- friends on / friends off: Friends access on or off.
+- group on / group off: Group access on or off (people whose active group is the HUD's get Trust).
+
+They follow the same rules as the buttons. The add and rem commands leave the Access menu open, as the buttons do. Block Wearer has no command: it's a button for Owners other than the wearer.
+
+━━━━━━━━━━━━━━ Capture (Access → Capture; its Help card has more)
+
+- capture: Opens the Capture menu.
+- capture on / capture off: Turns Capture on or off.
+- capture runaway: The captured wearer runs away (not while Helpless). Works while locked, under Strict and under Menu Block.
+- capture release: The captor lets the wearer go.
+- capture free: An Owner ends the capture.
+
+Owners change Capture (and the wearer for a set-up of their own, while not captured and not locked). Nobody captures by chat: only by touching the collar.
+
+━━━━━━━━━━━━━━ Animations
+
+- animations: Opens the Animations menu.
+- pose: Opens the pose list.
+- layers: Opens the Layers list.
+- pose <name>: Plays that pose. It needs the pose's full name (capitals don't matter).
+- stop: Stops the pose.
+- park: Sits the wearer on the ground and keeps them there (needs RLV).
+- unpark: Ends the Park.
+- poselock on / poselock off: Pose Lock on or off.
+- up / down: Raises or lowers the wearer one step (2 cm), as ▲ and ▼. Needs RLV, and a pose playing or Stand Height on.
+- up <number> / down <number>: That many steps (1 to 100). For example, up 5 raises the wearer 10 cm.
+
+They follow the same rules as the buttons.
+
+━━━━━━━━━━━━━━ Leash
+
+- leashmenu: Opens the Leash menu.
+- leash / grab: Takes the leash. When the wearer says it, they pick someone to follow instead.
+- unleash / unfollow: Takes the leash off, or ends a Follow.
+- yank: Stands the wearer up and pulls them quickly to the holder.
+- length: Opens the Length menu.
+- length <meters>: Sets the leash length (0.1 to 100 meters).
+- follow: Pick someone nearby to follow. Wearer only.
+- anchor: Opens the list of objects nearby, to tie the leash to one.
+- anchor <uuid>: Ties the leash to that object.
+- pass: Opens the list of people nearby, to hand the leash to one.
+- pass <uuid>: Hands the leash to that person. They still have to accept it.
+- face: Opens the Face list (needs RLV).
+- leash configure: Opens Configure.
+- leash noescape on / leash noescape off: No Escape on or off (the old leash strict on / off still works).
+- leash turn on / leash turn off: Turn on or off.
+- leash autotp on / leash autotp off: Auto TP on or off.
+
+They follow the same rules as the buttons. A leash holder who isn't on the access list can't use them.
+
+━━━━━━━━━━━━━━ RLV
+
+- rlv: Opens the RLV menu.
+- rlv on / rlv off: Turns the collar's RLV on or off, as Enable / Disable.
+- rlv add <restriction>: Switches that restriction on, by its name in the menu (rlv add touch far) or its RLV command (rlv add fly).
+- rlv rem <restriction>: Switches that restriction off, the same way.
+- restrictions: Opens the Restrictions menu.
+- exceptions: Opens the Exceptions menu.
+- relay: Opens the Relay menu.
+
+They follow the same rules as the buttons, and need RLV, except rlv and rlv on / off.
+
+━━━━━━━━━━━━━━ Force Sit
+
+- sit: Opens the Force Sit list.
+- sit <uuid>: Sits the wearer on that object.
+- sit ground: Sits the wearer on the ground.
+- stand / unsit: Stands the wearer up.
+
+They follow the same rules as the buttons, and need RLV.
+
+━━━━━━━━━━━━━━ Relay
+
+- relay off / relay ask / relay auto: Sets the relay's mode.
+- relay helpless on / relay helpless off: Helpless on or off.
+- relay wearer on / relay wearer off: Wearer on or off.
+- relay clear: Releases every relay device, as Clear All.
+
+They follow the same rules as the buttons, and need RLV.
+
+━━━━━━━━━━━━━━ Plugins
+
+- plugins: Opens the Plugins menu.
+- <plugin>: Opens that plugin's menu. The plugin's name is its script's name without the *: "cu mytoy" for a script named *mytoy.
+- <plugin> <words>: The words go to the plugin, so each plugin can have commands of its own. They come and go with its script.
+
+The locked wearer can't use plugins by chat, except "antiafk break" / "antiafk back", and "timer" while a lockdown runs (even under Strict). A captured wearer's "capture" works too (see Capture above).
+
+Spy plugin (only while it's installed; its Help card has more):
+- spy: Opens the Spy menu, or asks the wearer for consent the first time.
+- spy <report> on / spy <report> off: Turns one report on or off (home, detach, local, login, teleports, activity, relay, sitting). Owners only.
+
+Curfew plugin (only while it's installed; its Help card has more):
+- curfew: Opens the Curfew menu.
+- curfew on / curfew off: Turns Curfew on or off.
+- curfew start <time> / curfew end <time>: Sets the hours in Second Life time, like 22:00, 10pm or 7:30am.
+- curfew radius <metres> / curfew radius parcel: How far from the Home spot counts as Home.
+- curfew teleport on|off / curfew lockdown on|off: Turns Teleport or Lockdown on or off.
+- curfew skip: Skips the next curfew (again: puts it back).
+- curfew release: Ends the curfew that's on now.
+Owners change Curfew (and the wearer for a curfew of their own).
+
+Wardrobe plugin (only while it's installed; its Help card has more; needs RLV):
+- wardrobe: Opens the Wardrobe menu.
+- wardrobe outfit <name>: Wears an outfit from #RLV/Aresia/Outfits (everything else comes off first, but Body and what's locked), like "wardrobe outfit Casual/Jeans".
+- wardrobe wear <folder> / wardrobe remove <folder>: Puts on (over what's worn) or takes off a folder from #RLV/Aresia/Gear, with the folders inside it.
+- wardrobe strip: Takes everything off but Body, the collar, HUDs and what's locked.
+Everyone who can use the collar can use them; locks (Lock / Unlock, menu only) follow the ranks.
+
+AntiAFK plugin (only while it's installed; its Help card has more):
+- antiafk: Opens the AntiAFK menu.
+- antiafk on / antiafk off: Turns AntiAFK on or off.
+- antiafk idle <time> / antiafk idle away: How long without activity before "Are you there?", or only when the viewer marks the wearer Away.
+- antiafk answer <seconds>: How long the wearer has to answer (10 to 300).
+- antiafk checks <time> / antiafk checks off: Random spot checks about this often, or none.
+- antiafk penalty <time> / antiafk penalty off: How long the penalty lasts after the wearer is back, up to 7 days (its restrictions are chosen in the menu).
+- antiafk announce on|off / antiafk home on|off / antiafk breaks on|off: Turns Announce, Send Home or Breaks on or off.
+- antiafk break <time>: Takes (or, for an Owner, gives) a break. Works while locked and under Strict, while Breaks is on.
+- antiafk back: Ends the break. Works while locked and under Strict.
+Owners change AntiAFK (and the wearer for a set-up of their own). A <time> is minutes (45) or like 2h, 1h30 or 2d: Idle, Checks and breaks 1 minute to 8 hours, the penalty up to 7 days.
+
+Timer plugin (only while it's installed; its Help card has more):
+- timer: Opens the Timer menu. The locked wearer can use it while a lockdown runs (to see how long is left and add time), also under Strict.
+- timer start / timer start <time>: Starts the lockdown (with that time, if given): locks the collar, holds the chosen restrictions and Sit Lock.
+- timer release: Ends the lockdown early. Owners only.
+- timer add <time>: Adds time. Owners and the wearer; an Owner can take time off with a minus: timer add -30.
+- timer time <time>: Sets how long it lasts.
+- timer sit on|off / timer hide on|off / timer random on|off / timer online on|off: Turns Sit Lock, Hide Time, Random or Online Only on or off.
+Owners change Timer; the wearer sets up and starts their own while it's stopped, and can only add time once it runs. A <time> is minutes (45) or like 2h, 1h30 or 2d, up to 7 days. The restrictions are chosen in the menu.
+
+Proximity plugin (only while it's installed; its Help card has more):
+- proximity: Opens the Proximity menu.
+- proximity on / proximity off: Turns Proximity on or off.
+- proximity mode apply / proximity mode lift: Its restrictions go on (apply) or come off (lift) while an Owner is near.
+- proximity range <metres> / proximity range region: How near an Owner must be (1 to 255 m), or anywhere in the region.
+- proximity trust on|off / proximity tell on|off: Turns Trust Counts or Tell Wearer on or off.
+Owners change Proximity (and the wearer for a set-up of their own). The restrictions are chosen in the menu.
+
+Bell plugin (only while it's installed; its Help card has more):
+- bell: Opens the Bell menu.
+- bell on / bell off: Turns the bell on or off (it rings from the worn collar when the wearer presses or lets go of a movement key, again and again while they run, and when they bump into something).
+- bell show / bell hide: Shows or hides the collar's bell prims.
+- bell ring: Rings it once. Owners, Trust and the wearer.
+- bell volume <1-10>: Sets the volume.
+- bell sound <name or number>: Picks a sound (bell sound silver 2, bell sound 1), or a sound's UUID.
+- bell delay <seconds>: How often it rings while running, 0.5 to 5 (bell delay 1.5).
+- bell leash on / bell leash off: Whether it rings while the wearer is led on the leash.
+Owners change the Bell (and the wearer for a set-up of their own).
+
+Locations plugin (only while it's installed; its Help card has more):
+- locations: Opens the Locations menu.
+- locations on / locations off: Turns Locations on or off.
+- locations mode allow / locations mode block: Only the places on the list (allow), or anywhere but them (block).
+- locations add parcel / locations add region: Adds the parcel or the region the wearer is in.
+- locations add region <name or map link>: Adds any region by its name or a map link (locations add region Da Boom).
+- locations remove <number>: Takes that place off the list (7 is the first on page 2).
+- locations sendback last / locations sendback home: Where the teleport back goes: the last allowed spot, or Home.
+- locations withowner on / locations withowner off: Anywhere is allowed while an Owner is in the region.
+Owners change Locations (and the wearer for a set-up of their own).
+
+Hovertext plugin (only while it's installed; its Help card has more):
+- hovertext: Opens the Hovertext menu.
+- hovertext on / hovertext off: Turns the floating text on or off.
+- hovertext text <words>: Sets the text and turns it on. \n starts a new line (hovertext text Property of\nMistress).
+- hovertext color <color>: A color's name, #ff50b4, or red green blue from 0 to 255.
+Owners change the Hovertext (and the wearer for a set-up of their own).

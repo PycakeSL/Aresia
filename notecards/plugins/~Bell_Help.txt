@@ -1,0 +1,62 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Bell ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bell is a plugin that puts a bell on the collar. It rings:
+- when the wearer presses or lets go of a movement key: walking off, stopping, jumping, crouching, flying up or down. Each tap rings, and a new ring starts the sound over.
+- again and again while they run, every Delay (1 second at first). Nothing else rings in between, so a stop right after a ring is quiet.
+- when they bump into something.
+- when someone touches a bell prim on the collar. The same person can ring it once every 10 seconds, and the wearer is told who did.
+- with Leash on: when they're led along on the leash and when that stops, and again and again if they're dragged at a run.
+
+Walking on, flying on and turning don't ring it.
+
+Only the worn collar rings. With no collar worn, the bell stays silent, even while it's on.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Bell menu shows whether it's on, the sound, the volume, the Delay, Leash, and whether the bell is shown.
+
+- Enable / Disable: Turns the ringing on or off.
+- Show / Hide: Shows or hides the bell on the collar. If the collar has no bell, you're told so.
+- Sound: Pick Brass 1, Silver 1 or Silver 2. Each one rings when you pick it, so you can hear it first. Custom: type the UUID of any sound.
+- Vol - / Vol +: Quieter or louder, from 1 to 10. It rings at the new volume.
+- Delay - / Delay +: How often it rings while running, from 0.5 to 5 seconds, half a second at a time. Longer lets each ring play out.
+- Leash: Whether it rings while the wearer is led on the leash.
+- Ring: Rings the bell once. Owners, Trust users and the wearer can ring it, even while it's off. When someone else rings it, the wearer is told who.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything.
+- The wearer can set the bell up for themselves. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set it up again.
+- Trust users can open Bell to see it and ring it. Nobody else can.
+- The locked wearer can't open plugins.
+
+━━━━━━━━━━━━━━ Putting A Bell On The Collar
+
+A bell is any prim of the collar with $bell in its description (Edit → General → Description). Show and Hide show or hide those prims. Until someone uses Show or Hide, they stay as the collar was made.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- The collar needs its newest script for the Bell: an older one doesn't ring.
+- The rings play from the collar's bell prim and move with the wearer. A new ring starts the sound over.
+- Ringing doesn't need a bell prim, and a hidden bell still rings.
+- While it's on, it listens to the movement keys (they still move you as always), so your viewer may show a Release Keys button, as with AntiAFK. Pressing it stops the key rings until the Bell is changed or the HUD is worn again.
+- A Custom sound must be a sound's UUID that anyone can play (copy it from a sound in your inventory, or from its creator). A UUID that isn't a sound just stays silent.
+- Updating keeps the Bell's settings, if the Bell script is put in the new HUD.
+- The bell sounds are OpenCollar's, by Wendy Starfall (normalized by Trix7125), licensed CC BY-SA 4.0. See the ATTRIBUTIONS card.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu bell: Opens the Bell menu.
+- cu bell on / cu bell off: Turns the bell on or off (it rings from the worn collar when the wearer presses or lets go of a movement key, again and again while they run, and when they bump into something).
+- cu bell show / cu bell hide: Shows or hides the collar's bell prims.
+- cu bell ring: Rings it once. Owners, Trust and the wearer.
+- cu bell volume <1-10>: Sets the volume.
+- cu bell sound <name or number>: Picks a sound (cu bell sound silver 2, cu bell sound 1), or a sound's UUID.
+- cu bell delay <seconds>: How often it rings while running, 0.5 to 5 (cu bell delay 1.5).
+- cu bell leash on / cu bell leash off: Whether it rings while the wearer is led on the leash.
+
+They follow the same rules as the buttons.

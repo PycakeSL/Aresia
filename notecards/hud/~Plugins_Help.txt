@@ -1,0 +1,21 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Plugins ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Plugins are extra add-ons for the collar. They are separate from the collar's own features (Access, RLV, Leash, Animations and Settings), so you can add only the ones you want.
+
+Each plugin you have installed shows up as a button in the Plugins menu. Press it to open that plugin's own menu. If the menu is empty, no plugins are installed yet. The menu shows 6 plugins a page; with more, ◀ and ▶ at the bottom right switch pages.
+
+━━━━━━━━━━━━━━ Adding A Plugin
+
+Plugins come as scripts. To add one, drop the plugin script into the collar HUD's contents (edit the HUD, open the Content tab, and drag the script in). It shows up in the Plugins menu on its own.
+
+To remove a plugin, delete its script from the collar HUD's contents. Any restrictions or locks it was holding come off, and go back on if you put it in again.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+- plugins: Opens the Plugins menu.
+- <plugin>: Opens that plugin's menu. The plugin's name is its script's name without the *: "cu mytoy" for a script named *mytoy.
+- <plugin> <words>: The words go to the plugin, so each plugin can have commands of its own. They come and go with its script.
+
+The locked wearer can't use plugins by chat, except "antiafk break" / "antiafk back" (AntiAFK plugin) and "timer" while a lockdown runs (Timer plugin). Capture isn't a plugin any more: it's in Access → Capture. See the main Help card for the prefix and channel. The COMMANDS card that came with the collar lists every command.
+
+More plugins are on the way. Check back for updates.

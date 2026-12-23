@@ -1,0 +1,53 @@
+━━━━━━━━━━━━━━━━━━━━━━━━ Locations ━━━━━━━━━━━━━━━━━━━━━━━━
+
+Locations is a plugin that keeps the wearer out of places, or only in them. Choose whole regions or single parcels. With a Block List, the wearer may go anywhere but the places listed. With an Allow List, they may go only to the places listed. If they go somewhere they aren't allowed, they're told to leave. With RLV, after 10 seconds they're teleported back.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Locations menu shows the status, the settings (✔ on, ✕ off), and where the wearer is right now: whether that place is allowed, and how many seconds are left before the teleport back.
+
+- Enable / Disable: Turns Locations on or off.
+- Mode: Switches between Block List (everywhere but the places) and Allow List (only the places).
+- Places: The list, 6 to a page (◀ and ▶ for more). A number opens that place, and Remove takes it off the list.
+  - Add Parcel: Adds the parcel the wearer stands on. A parcel can only be added while the wearer is on it.
+  - Add Region: Adds the whole region the wearer is in.
+  - Type Region: Adds any region by its name, or by a map link to it (a maps.secondlife.com or secondlife:// link). It must be a real region.
+- Send Back: Where the teleport takes them. The last allowed spot is where Locations last saw them somewhere allowed. Home is the spot from Settings → Set Home. If the one chosen isn't known, the other is used.
+- With Owner: The wearer may go anywhere while an Owner is in the same region. When the Owner leaves, the place counts again.
+- My Reports: Owners only. Sends you an IM when the wearer goes somewhere they aren't allowed, leaves it, or is teleported back, and when Locations is turned on or off.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything.
+- The wearer can set Locations up for themselves. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set it up again.
+- The wearer and Trust users can open Locations and see its places. Nobody else can.
+- The locked wearer can't open plugins.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Home's parcel (Settings → Set Home) is always allowed, so there's always somewhere to send the wearer.
+- A parcel is matched by its own ID. Renaming it doesn't matter, but a parcel that is split, joined or rebuilt may get a new ID and need adding again.
+- It looks every 5 seconds, and at once after a teleport or a region crossing.
+- The teleport is tried 3 times, a minute apart. It doesn't happen while a leash of the same rank or higher holds the wearer (an Owner may lead them anywhere), or while they're parked or kept seated by a higher rank, or captured (a set-up of the wearer's own). A lower rank's leash lets go first.
+- Changing the Mode or the places forgets the last allowed spot, because it might not be allowed now. Until the wearer is somewhere allowed again, Send Back uses Home.
+- Without RLV, the wearer is only told to leave, and Owners with My Reports get an IM.
+- After a login, Locations waits for the RLV check (at most 40 seconds) before it acts.
+- It can only stop the wearer from staying somewhere. It can't stop a teleport from starting.
+- Updating keeps Locations' settings and places, if the Locations script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu locations: Opens the Locations menu.
+- cu locations on / cu locations off: Turns Locations on or off.
+- cu locations mode allow / cu locations mode block: Only the places on the list (allow), or anywhere but them (block).
+- cu locations add parcel / cu locations add region: Adds the parcel or the region the wearer is in.
+- cu locations add region <name or map link>: Adds any region by its name or a map link (cu locations add region Da Boom).
+- cu locations remove <number>: Takes that place off the list (7 is the first on page 2).
+- cu locations sendback last / cu locations sendback home: Where the teleport back goes: the last allowed spot, or Home.
+- cu locations withowner on / cu locations withowner off: Anywhere is allowed while an Owner is in the region.
+
+They follow the same rules as the buttons.

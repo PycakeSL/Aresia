@@ -1,0 +1,109 @@
+# RLV Restrictions: the list behind RLV → Restrictions.
+#
+# One restriction per line:   Category | Label | command
+#   - Categories appear in the menu in the order they first show up here (3 per page).
+#   - At most 9 restrictions per category. Category names up to 20 characters, no commas.
+#   - Labels must be unique: the collar remembers on/off and ✎ values by label.
+#   - A command with ":value" can be changed in the menu with ✎. One ending in ":" has no
+#     value until one is set with ✎; a blank ✎ answer goes back to the value here.
+#   - Commands ending in "_sec" (secure) follow RLV → Secure: on, only the collar's own
+#     exceptions count; off (🔓), they're sent without "_sec", so other objects' count too.
+#   - $self is replaced by the collar's own key.
+#   - Commands can't contain , or =
+#   - Lines starting with # and empty lines are skipped.
+#
+# After editing, save the notecard: the collar reloads it by itself.
+
+Touch | Touch far | touchfar:1.5
+Touch | Touch anything | touchall
+Touch | Touch world | touchworld
+Touch | Touch HUDs | touchhud
+Touch | Touch self | touchattachself
+Touch | Touch others | touchattachother
+Touch | Interact | interact
+Touch | Touch attachments | touchattach
+
+Outfit | Detach any wearable | remoutfit
+Outfit | Attach any wearable | addoutfit
+Outfit | Detach any mesh | remattach
+Outfit | Attach any mesh | addattach
+Outfit | Can wear outside #RLV | unsharedwear
+Outfit | Can unwear outside #RLV | unsharedunwear
+Outfit | Can wear from #RLV | sharedwear
+Outfit | Can unwear from #RLV | sharedunwear
+
+Teleport | Request TP | tprequest_sec
+Teleport | Receive TP | tplure_sec
+Teleport | TP by location | tploc
+Teleport | TP by landmark | tplm
+Teleport | TP Local | tplocal:1.5
+
+Movement | Temporary run (double tap) | temprun
+Movement | Always run (ctrl + r) | alwaysrun
+Movement | Fly | fly
+Movement | Jump | jump
+Movement | Sit | sit
+Movement | Unsit | unsit
+Movement | Sit TP | sittp:1.5
+Movement | Stand TP | standtp
+
+View | Minimap | showminimap
+View | World map | showworldmap
+View | Location | showloc
+View | Nearby | shownearby
+View | Nametags | shownametags:
+View | Names | shownames
+View | Render far avatars | camavdist:3
+View | HUD Hovertext | showhovertexthud
+View | World Hovertext | showhovertextworld
+
+Build | Rez objects | rez
+Build | Edit all | edit
+Build | Edit attachments | editattach
+Build | Edit world | editworld
+Build | Edit specific object | editobj:$self
+
+Inventory | Open inventory | showinv
+Inventory | View notes | viewnote
+Inventory | Share items | share_sec
+Inventory | View scripts | viewscript
+Inventory | View textures | viewtexture
+
+Camera | Max zoom | camzoommax:3.5
+Camera | Min zoom | camzoommin:3.5
+Camera | Max distance | camdistmax:3.5
+Camera | Min distance | camdistmin:3.5
+Camera | Unlock cam | camunlock
+Camera | Force mouselook | camdistmax:0
+
+# Chat on channels also stops the wearer's own /1 collar commands (menus still work).
+Chat | Send chat | sendchat
+Chat | Shout | chatshout
+Chat | Normal chat | chatnormal
+Chat | Whisper | chatwhisper
+Chat | Hear chat | recvchat_sec
+Chat | See emotes | recvemote_sec
+Chat | Gestures | sendgesture
+Chat | Chat on channels | sendchannel_sec
+
+# RLV → Exceptions lets Owners and Trust through these (and Hear chat / See emotes).
+# ✎ takes a distance in metres as min;max: 0;20 still lets IMs through with avatars within
+# 20 m. RLVa viewers only (Firestorm and others): other viewers don't block IMs at all with a
+# distance set. Nametags' ✎ takes one distance: tags stay visible within it (RLVa only too).
+IM | Send IMs | sendim_sec:
+IM | Start IMs | startim:
+IM | Receive IMs | recvim_sec:
+
+# Hide textures: ✎ takes any texture UUID (the default is SL's blank texture).
+# Highlight transparent and Wireframe only work in RLVa viewers (Firestorm and others).
+Sight | All hovertext | showhovertextall
+Sight | Hide textures | camtextures:5748decc-f629-461c-9a36-a35a221fe21f
+Sight | Highlight transparent | viewtransparent
+Sight | Wireframe | viewwireframe
+
+# Buy and Pay only work in RLVa viewers.
+Other | Change group | setgroup
+Other | Environment | setenv
+Other | Debug settings | setdebug
+Other | Buy | buy
+Other | Pay | pay

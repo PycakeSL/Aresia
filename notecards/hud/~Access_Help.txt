@@ -1,0 +1,58 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━ Access ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The Access menu decides who can use the collar. Owners and the wearer can open it. The wearer has limits (see The Wearer below).
+
+━━━━━━━━━━━━━━ The Roles
+
+- Owner: Can use everything, including this menu and RLV Exceptions.
+- Trust: Can use everything except Access, RLV Exceptions and turning on Strict.
+- Blocked: Can't open the menu at all.
+- Not on any list: Can't open the menu, unless Public, Friends or Group is on. With Capture on, they're offered to capture the wearer instead (see the Capture Help card).
+
+━━━━━━━━━━━━━━ The Buttons
+
+- Owner / Trust / Block: Opens that list's page. It shows who is on it, six at a time (◀ and ▶ for more pages).
+  - A number: Removes that person from the list.
+  - Add: Pick a person nearby, or 1 to type a UUID (it must belong to an avatar). The Block page doesn't offer the wearer: that's Block Wearer.
+  - Back: Returns to the Access menu.
+- Public: Anyone who isn't on a list gets Trust access.
+- Friends: The wearer's friends get Trust access.
+- Group: Anyone whose active group is the HUD's group gets Trust access (the HUD's group is the wearer's active group when it's worn).
+- Trust Wearer: Lets the wearer add people to Trust while the collar is locked. Only an Owner can change it.
+- Block Wearer: The wearer can't open the menu at all, nor use chat commands. Their own RLV devices still work with the relay. Only an Owner who isn't the wearer can switch it, and only while the wearer isn't on the Trust or Owner list. It turns itself off when nobody else is an Owner any more.
+- Capture: Opens the Capture menu (see the Capture Help card).
+- List: Tells you in chat who is on each list.
+- Help: Gives you this card.
+- Back: Returns to the main menu.
+
+━━━━━━━━━━━━━━ The Wearer
+
+- The list starts empty. While nobody is an Owner, the wearer has full access, like an Owner: they can add Owners, themselves too.
+- Once someone is an Owner, only an Owner can add or remove Owners.
+- While the collar is unlocked, the wearer can add and remove Trust and Blocked users, and switch Public, Friends and Group.
+- While the collar is locked, a wearer who isn't an Owner can only add people: to Block, and to Trust while Trust Wearer is on. They can't remove anyone, move someone off another list, or switch Public, Friends, Group or Trust Wearer.
+- With nobody on the Owner list, Public + Lock holds the wearer to those same rules when someone else locked it. Anyone nearby can then unlock them. A lock the wearer put on themselves, they can always unlock.
+- While the wearer is captured, it counts as having an Owner: they can't change the Owner list, and the lock holds them. The captor is on the Trust list until the capture ends. While Helpless, the wearer can't take their captor off it. With Capture's Menu Block, the wearer is blocked until the capture ends: touching the collar opens only Capture (for Run Away).
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Adding someone who is already on another list moves them to the new one. Adding them to the list they're already on just says so.
+- The wearer isn't blocked through the Block list any more: use Block Wearer. It doesn't ask the wearer first.
+- When the wearer takes themselves off the Owner list while someone else is an Owner, they're asked to confirm first (2 minutes to answer).
+- If the list ends up with no Owner, the wearer has full access again.
+- An Owner wearer can always unlock the collar, Public or not.
+- When the wearer adds someone else as Owner, that person is asked first and has 2 minutes to accept. They must be in the same region. When they accept, the HUD plays a sound only the wearer hears. An Owner adding another Owner isn't asked.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+- access: Opens the Access menu.
+- access list: Tells you in chat who is on each list.
+- add owner / add trust / add block: Opens the list of people nearby, to add one to that list.
+- add owner <uuid> / add trust <uuid> / add block <uuid>: Adds that person straight away. The UUID must be an avatar's.
+- rem owner / rem trust / rem block: Opens that list's page, to remove someone from it.
+- rem owner <uuid> / rem trust <uuid> / rem block <uuid>: Removes that person straight away.
+- public on / public off: Public access on or off.
+- friends on / friends off: Friends access on or off.
+- group on / group off: Group access on or off (people whose active group is the HUD's get Trust).
+
+They follow the same rules as the buttons. The add and rem commands leave the Access menu open, as the buttons do. See the main Help card for the prefix and channel. The COMMANDS card that came with the collar lists every command.

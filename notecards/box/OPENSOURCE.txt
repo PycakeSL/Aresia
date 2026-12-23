@@ -1,0 +1,7 @@
+Aresia is now opensource.
+
+You are free to modify the current scripts as you see fit.
+
+If you edit and save the script named main in the HUD, Update and Redeliver stop working in your copy. Everything else still works.
+
+GitHub: https://github.com/PycakeSL/Aresia

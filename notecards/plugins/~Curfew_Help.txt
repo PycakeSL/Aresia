@@ -1,0 +1,59 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━ Curfew ━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Curfew is a plugin that keeps the wearer at Home during set hours. You choose the hours and the days. When curfew starts, a wearer who isn't Home can be teleported there, and Lockdown can keep them from leaving until it's over.
+
+Home is the spot saved in the collar's Settings → Set Home (or the "sethome" chat command), shared by every plugin. By default the whole Home parcel counts as Home. Radius can make it a distance from that spot instead: for a skybox, stand in the skybox when you press Set Home and pick a small radius, so the ground below doesn't count.
+
+━━━━━━━━━━━━━━ What It Does
+
+- Warnings: The wearer is told 15, 5 and 1 minutes before curfew starts.
+- Teleport: When curfew starts and the wearer isn't Home, they're teleported Home (needs RLV). It tries up to 3 times, a minute apart, and tells the Owners if it couldn't.
+- Lockdown: During curfew the wearer can't teleport away by map or landmark, or accept teleport offers (people on the collar's RLV exceptions can still offer them; by default, the Owners). If they still leave Home, they have 10 seconds to go back, then they're teleported Home. Needs RLV.
+- Logging in during curfew away from Home counts as curfew starting: they're teleported Home once RLV is ready.
+- When curfew ends, Lockdown's limits come off and the wearer is told.
+- Without RLV, the warnings and reports still work, but nobody is teleported or held.
+- Nothing is teleported while someone of the curfew's rank or higher holds the leash, or while the wearer is parked or held by Stay Seated by a higher rank than whoever set the curfew, or captured (a curfew the wearer set themselves). Curfew tries again a minute later.
+
+━━━━━━━━━━━━━━ Buttons
+
+The Curfew menu shows the status (off, when it starts, or how long is left), the hours, the days, Home and its radius, Teleport and Lockdown (✔ on, ✕ off), and where the wearer is now.
+
+- Start / End: The curfew hours, in Second Life time. Move them by 15 minutes or an hour, or press Type (or the time itself) to type one, like 22:00, 10pm or 7:30am. Start and End can't be the same.
+- Days: The days curfew happens on: each day on its own, or Every Day, Weekdays or Weekends. A curfew that goes past midnight counts for the day it starts.
+- Radius: How far from the Home spot still counts as Home: 2 to 100 metres, Custom (type 1 to 1000), or Parcel (anywhere on the Home parcel, at any height; the default). The menu shows how far the wearer is from the spot right now, so you can find the edge.
+- Teleport: Teleport the wearer Home when curfew starts, on or off.
+- Lockdown: Hold the wearer at Home during curfew, on or off.
+- Enable / Disable: Turns Curfew on or off. It needs a Home first.
+- Skip Next: The next curfew doesn't happen. Press it again to put it back. While a curfew is on, this button is Release: it ends tonight's curfew early.
+- My Reports: For an Owner: start or stop the reports to yourself. It's off until you turn it on. An Owner who is removed from Access, or moved to Trust or Block, loses it.
+- Help: Gives you this card.
+- Back: Returns to the Plugins menu.
+
+━━━━━━━━━━━━━━ Who Can Change It
+
+- Owners can change everything (and the wearer, while no Owner is listed).
+- The wearer can set a curfew on themselves while the collar is unlocked. Once an Owner changes it, only an Owner can change it or turn it off. When it's off, the wearer can set their own again.
+- The wearer and Trust users can open Curfew to see it. Nobody else can.
+- While the collar is locked, the wearer can't open plugins at all.
+
+━━━━━━━━━━━━━━ Good To Know
+
+- Reports come as IMs from ":", in the same style as Spy's, for example: Cupcake Puppy · 22:00 SLT Curfew → started, away at Rising Gorge (232,198,3600), teleporting Home. Each Owner who wants them turns on My Reports.
+- The hours are Second Life time (Pacific).
+- A region's landing point or telehub can stop the teleport from landing on the exact spot, unless the land belongs to the wearer.
+- Nothing happens while the wearer is offline. A login during curfew is handled.
+- Updating keeps Curfew's settings, if the Curfew script is put in the new HUD.
+
+━━━━━━━━━━━━━━ Chat Commands
+
+See the main Help card for the prefix and channel. If the prefix is "cu":
+
+- cu curfew: Opens the Curfew menu.
+- cu curfew on / cu curfew off: Turns Curfew on or off.
+- cu curfew start <time> / cu curfew end <time>: Sets the hours in Second Life time, like 22:00, 10pm or 7:30am.
+- cu curfew radius <metres> / cu curfew radius parcel: How far from the Home spot counts as Home.
+- cu curfew teleport on|off / cu curfew lockdown on|off: Turns Teleport or Lockdown on or off.
+- cu curfew skip: Skips the next curfew (again: puts it back).
+- cu curfew release: Ends the curfew that's on now.
+
+They follow the same rules as the buttons.
