@@ -40,7 +40,7 @@
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 string  SYSTEM_NAME    = "Aresia";  // shown in the menus
-string  SYSTEM_VERSION = "1.0.0";
+string  SYSTEM_VERSION = "1.0.1";
 integer WIPE_ON_RESET  = TRUE;      // FALSE = a reset keeps every setting
 
 // Updates. This script has to be saved with Use Experience ticked for them
