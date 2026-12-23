@@ -1,7 +1,7 @@
 # Setting up Aresia
 
 How to build Aresia from the files here. Just want to wear it? Get it on the
-[Marketplace](https://marketplace.secondlife.com/p/Aresia-Collar-System/29052672).
+[Marketplace](https://marketplace.secondlife.com/p/Aresia-Collar-System/29067947).
 
 You need two objects: a **collar** you can modify and a **HUD** (one prim is enough). The RLV features also need a
 viewer with RLV turned on.

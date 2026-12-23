@@ -7,7 +7,7 @@
 **An upgraded collar system for anyone to enjoy.**<br>
 Free and open source, for Second Life.
 
-[![Marketplace](docs/readme/button-marketplace.svg)](https://marketplace.secondlife.com/p/Aresia-Collar-System/29052672)&nbsp;
+[![Marketplace](docs/readme/button-marketplace.svg)](https://marketplace.secondlife.com/p/Aresia-Collar-System/29067947)&nbsp;
 [![Website](docs/readme/button-website.svg)](https://aresia-collar.pages.dev/)
 
 </div>
@@ -29,7 +29,7 @@ I have tried a lot of collar systems in Second Life. Some are better than others
 
 ## Getting it
 
-**Just want to wear it?** Get it on the [Marketplace](https://marketplace.secondlife.com/p/Aresia-Collar-System/29052672). The [website](https://aresia-collar.pages.dev/) explains every menu and chat command.
+**Just want to wear it?** Get it on the [Marketplace](https://marketplace.secondlife.com/p/Aresia-Collar-System/29067947). The [website](https://aresia-collar.pages.dev/) explains every menu and chat command.
 
 **Want to build or change it?** Start with the [setup guide](docs/SETUP.md). The [plugin guide](docs/PLUGINS.md) covers each plugin and how to write your own.
 
