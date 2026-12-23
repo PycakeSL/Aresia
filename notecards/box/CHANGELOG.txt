@@ -1,5 +1,4 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━ Changelog ━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
 What's new in each version of Aresia, newest first. Your version is at the top of the main menu.
 
 ━━━━━━━━━━━━━━ Version 1.0.1
@@ -7,6 +6,7 @@ What's new in each version of Aresia, newest first. Your version is at the top o
 - Aresia is now free, open source and full permission. See the OPENSOURCE card.
 - New color scheme.
 - Update and Redeliver now send you everything directly, without a box to open.
+- Capture mode "auto leash" is now default on
 
 ━━━━━━━━━━━━━━ Version 1.0.0
 
